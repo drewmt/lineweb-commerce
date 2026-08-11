@@ -156,6 +156,7 @@ export default function Edit( { attributes, setAttributes } ) {
 					</p>
 					{ [ 0, 1, 2, 3 ].map( ( index ) => (
 						<ComboboxControl
+							__next40pxDefaultSize
 							key={ index }
 							label={ sprintf(
 								/* translators: %d: product position. */
@@ -221,6 +222,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						/>
 					) ) }
 					<SelectControl
+						__next40pxDefaultSize
 						label={ __( 'Heading level', 'lineweb-commerce' ) }
 						value={ String( attributes.headingLevel ) }
 						options={ [ 2, 3, 4 ].map( ( level ) => ( {
@@ -232,6 +234,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						}
 					/>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __(
 							'Differences button label',
 							'lineweb-commerce'

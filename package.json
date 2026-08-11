@@ -19,7 +19,7 @@
     "lockfile:sanitize": "node tools/sanitize-package-lock.mjs",
     "plugin-zip": "wp-scripts plugin-zip",
     "start": "wp-scripts start --experimental-modules --blocks-manifest",
-    "test:e2e": "WP_BASE_URL=http://localhost:8888 wp-scripts test-e2e",
+    "test:e2e": "WP_BASE_URL=http://localhost:8888 playwright test --config playwright.config.ts",
     "test:unit": "wp-scripts test-unit-js --runInBand --no-watchman"
   },
   "dependencies": {

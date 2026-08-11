@@ -68,6 +68,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 					initialOpen
 				>
 					<ComboboxControl
+						__next40pxDefaultSize
 						label={ __(
 							'WooCommerce product',
 							'lineweb-commerce'
@@ -96,6 +97,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 				</PanelBody>
 				<PanelBody title={ __( 'Delivery rules', 'lineweb-commerce' ) }>
 					<SelectControl
+						__next40pxDefaultSize
 						label={ __( 'Rules source', 'lineweb-commerce' ) }
 						value={ attributes.profileSource }
 						options={ [
@@ -129,6 +131,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 					{ ! usesGlobal && (
 						<>
 							<RangeControl
+								__next40pxDefaultSize
 								label={ __(
 									'Minimum business days',
 									'lineweb-commerce'
@@ -147,6 +150,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 								}
 							/>
 							<RangeControl
+								__next40pxDefaultSize
 								label={ __(
 									'Maximum business days',
 									'lineweb-commerce'
@@ -159,6 +163,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 								}
 							/>
 							<RangeControl
+								__next40pxDefaultSize
 								label={ __(
 									'Daily cutoff hour',
 									'lineweb-commerce'
@@ -203,6 +208,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 				</PanelBody>
 				<PanelBody title={ __( 'Messages', 'lineweb-commerce' ) }>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __(
 							'Out-of-stock message',
 							'lineweb-commerce'
@@ -213,6 +219,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 						}
 					/>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __( 'Backorder message', 'lineweb-commerce' ) }
 						value={ attributes.backorderMessage }
 						onChange={ ( backorderMessage ) =>
@@ -220,6 +227,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 						}
 					/>
 					<SelectControl
+						__next40pxDefaultSize
 						label={ __( 'Heading level', 'lineweb-commerce' ) }
 						value={ String( attributes.headingLevel ) }
 						options={ [ 2, 3, 4 ].map( ( level ) => ( {

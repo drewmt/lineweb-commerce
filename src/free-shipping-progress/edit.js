@@ -46,6 +46,7 @@ export default function Edit( { attributes, setAttributes } ) {
 					initialOpen
 				>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __( 'Threshold', 'lineweb-commerce' ) }
 						help={ __(
 							'Use 0 to detect the matching WooCommerce free-shipping method automatically.',
@@ -70,6 +71,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						</Notice>
 					) }
 					<TextControl
+						__next40pxDefaultSize
 						label={ __(
 							'Editor preview cart total',
 							'lineweb-commerce'
@@ -90,6 +92,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 				<PanelBody title={ __( 'Messages', 'lineweb-commerce' ) }>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __( 'Progress message', 'lineweb-commerce' ) }
 						help={ __(
 							'Use {amount} for the live remaining amount.',
@@ -101,6 +104,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						}
 					/>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __( 'Success message', 'lineweb-commerce' ) }
 						value={ attributes.successMessage }
 						onChange={ ( successMessage ) =>
@@ -108,6 +112,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						}
 					/>
 					<TextControl
+						__next40pxDefaultSize
 						label={ __( 'Empty-cart message', 'lineweb-commerce' ) }
 						value={ attributes.emptyMessage }
 						onChange={ ( emptyMessage ) =>

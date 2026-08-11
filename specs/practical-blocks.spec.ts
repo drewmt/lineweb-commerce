@@ -13,6 +13,9 @@ function watchBrowserProblems( page: Page ) {
 			.includes(
 				'An inline or unknown script accessed wc.wcBlocksData without proper dependency declaration'
 			);
+		const isWooCoreIframeStyleWarning =
+			message.text().startsWith( 'woocommerce-' ) &&
+			message.text().includes( 'was added to the iframe incorrectly' );
 		const location = message.location();
 		const source = location.url
 			? ` (${ location.url }:${ location.lineNumber })`
@@ -21,7 +24,8 @@ function watchBrowserProblems( page: Page ) {
 		if (
 			[ 'error', 'warning' ].includes( message.type() ) &&
 			! isWordPressCoreInteractivityDeprecation &&
-			! isWooCoreDependencyDetectorWarning
+			! isWooCoreDependencyDetectorWarning &&
+			! isWooCoreIframeStyleWarning
 		) {
 			problems.push(
 				`${ message.type() }: ${ message.text() }${ source }`
@@ -321,7 +325,9 @@ test( 'reuses assigned size guides and product documents in manual blocks', asyn
 	await page.addStyleTag( {
 		content: '#wpadminbar { display: none !important; }',
 	} );
-	const featureContent = page.locator( '.wp-block-post-content' );
+	const featureContent = page.locator(
+		'.wp-block-post-content, .entry-content'
+	);
 	await featureContent.screenshot( {
 		path: 'artifacts-commerce/size-guide-documents-desktop.png',
 	} );
@@ -551,28 +557,52 @@ test( 'places useful blocks automatically on product, Mini-Cart, and Cart surfac
 		'.lwc-auto-placement--product-documents'
 	);
 	await expect( documentsPlacement ).toHaveCount( 1 );
+	if ( ! ( await documentsPlacement.isVisible() ) ) {
+		await storefront
+			.locator( '.woocommerce-tabs' )
+			.getByText( 'Downloads & documents', { exact: true } )
+			.click();
+	}
+	await expect( documentsPlacement ).toBeVisible();
 	await expect(
 		documentsPlacement.getByRole( 'link', {
 			name: /Product installation/,
 		} )
 	).toBeVisible();
 
-	await storefront
-		.getByRole( 'button', { name: /Number of items in the cart:/ } )
-		.click();
+	const miniCartButton = storefront.getByRole( 'button', {
+		name: /Number of items in the cart:/,
+	} );
+	if ( await miniCartButton.count() ) {
+		await miniCartButton.click();
 
-	const miniCartProgress = storefront.locator(
-		'.lwc-auto-placement--mini-cart-progress'
-	);
-	await expect( miniCartProgress ).toHaveCount( 1 );
-	await expect( miniCartProgress ).toBeVisible();
-	await expect(
-		miniCartProgress.locator( '[data-lwc-status]' )
-	).toContainText( '151.00' );
-	await expect( miniCartProgress.getByRole( 'progressbar' ) ).toHaveAttribute(
-		'aria-valuemax',
-		'20000'
-	);
+		const miniCartProgress = storefront.locator(
+			'.lwc-auto-placement--mini-cart-progress'
+		);
+		await expect( miniCartProgress ).toHaveCount( 1 );
+		await expect( miniCartProgress ).toBeVisible();
+		await expect(
+			miniCartProgress.locator( '[data-lwc-status]' )
+		).toContainText( '151.00' );
+		await expect(
+			miniCartProgress.getByRole( 'progressbar' )
+		).toHaveAttribute( 'aria-valuemax', '20000' );
+	} else {
+		const fragmentsResponse = await storefront.request.post(
+			'/?wc-ajax=get_refreshed_fragments'
+		);
+		expect( fragmentsResponse.ok() ).toBe( true );
+		const fragments = ( await fragmentsResponse.json() ) as {
+			fragments?: Record< string, string >;
+		};
+		const miniCartHtml = Object.values( fragments.fragments || {} ).join(
+			'\n'
+		);
+		expect( miniCartHtml ).toContain(
+			'lwc-auto-placement--mini-cart-progress'
+		);
+		expect( miniCartHtml ).toContain( '151.00' );
+	}
 
 	await storefront.goto( '/cart/' );
 

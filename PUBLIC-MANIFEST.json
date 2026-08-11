@@ -91,7 +91,7 @@
     },
     {
       "path": "build/delivery-estimate/index.asset.php",
-      "sha256": "a2932965004187b6e4019c6a5606faea952a4c4399d20228d5292bc97f470f3a"
+      "sha256": "d7d65edf4ae1efd795ec6fd8d747f31dc0b18ac41726d9be0fb7894de4f8857d"
     },
     {
       "path": "build/delivery-estimate/index.css",
@@ -99,7 +99,7 @@
     },
     {
       "path": "build/delivery-estimate/index.js",
-      "sha256": "a5d76ac80fede5a01efa4affa8fdd0bedf86825200936a218537784ed1583519"
+      "sha256": "c9f9eb4b5b61227a02f060364dc6f2e77bf51ecdbf4155801b704466d6fba474"
     },
     {
       "path": "build/delivery-estimate/render.php",
@@ -131,7 +131,7 @@
     },
     {
       "path": "build/free-shipping-progress/index.asset.php",
-      "sha256": "68126266629598ca266e75341c07f4aa11305359dc274c8d429628888d3512c1"
+      "sha256": "221825c04ba6705320bdab83389419da61990d80a8f5b1898fa5958f483afb34"
     },
     {
       "path": "build/free-shipping-progress/index.css",
@@ -139,7 +139,7 @@
     },
     {
       "path": "build/free-shipping-progress/index.js",
-      "sha256": "cd4982870dcd49a507c2f7e463f4f2926be167132a66122606ed7bdb52d594a9"
+      "sha256": "7b03c1ae54351397227f8db40d735b9cd4d22eddf23bbb54e684f4c510b68df0"
     },
     {
       "path": "build/free-shipping-progress/render.php",
@@ -171,7 +171,7 @@
     },
     {
       "path": "build/product-comparison/index.asset.php",
-      "sha256": "0c37ecfc3e963df5ac8a59fd26fee975223c4364ad96d14484e18c5436161b5c"
+      "sha256": "a5484b0a33217b2cbab0f0c2288ab476e82d02534f4a38d12088f8565abd1207"
     },
     {
       "path": "build/product-comparison/index.css",
@@ -179,7 +179,7 @@
     },
     {
       "path": "build/product-comparison/index.js",
-      "sha256": "5bebd1a69bf233d2a649856193d5487d019ecbccd9e620e14f7dfd5c5191e1a8"
+      "sha256": "8ba6fec24c7abaf594f7926dcfb3479538c5a5825ca91788e2ae6cbe0481db24"
     },
     {
       "path": "build/product-comparison/render.php",
@@ -243,7 +243,7 @@
     },
     {
       "path": "build/product-specifications/index.asset.php",
-      "sha256": "82fee164e4b321581abda01984d359548ed98a4e825af0c5c0ff903f1cf87890"
+      "sha256": "830727abdeada7f7f4922b1f950dc09c295ab6ea9c5ec4ac0bcd3e867044503f"
     },
     {
       "path": "build/product-specifications/index.css",
@@ -251,7 +251,7 @@
     },
     {
       "path": "build/product-specifications/index.js",
-      "sha256": "805c8ad59940a5aba777a98400ca77fa5b85f166a53bd3e004a7af09b8adc222"
+      "sha256": "943c1010cfed1a05686c099737063a22c238066b8d4dc520c3138542050d388f"
     },
     {
       "path": "build/product-specifications/render.php",
@@ -387,7 +387,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "983e2dc7535eaee55bb460e1d3d2527494713b8e8ee8ea6139422235ce009113"
+      "sha256": "bdb75ad3198e5b8d33922792916462f7925fd1676539148cdc8f126d71c0a2ab"
     },
     {
       "path": "playwright.config.ts",
@@ -403,7 +403,7 @@
     },
     {
       "path": "specs/practical-blocks.spec.ts",
-      "sha256": "a69967ee9716221091b1a2d62f20388c3e0466d11d08a3b03c10a7195a347722"
+      "sha256": "3e86ef6b7aa3cfd7d80ffbad8e36db0ae72b1709fa9c19869a728e2c6a5e057f"
     },
     {
       "path": "src/decision-room/block.json",
@@ -439,7 +439,7 @@
     },
     {
       "path": "src/delivery-estimate/edit.js",
-      "sha256": "f8dd233d522e1751727bf18a329872815aa187e071a3f610a37b2718640dde63"
+      "sha256": "2e5dd63eabea0f202dfc451beb52a38507ab3c336f6e6064b80ef85a3517eb8c"
     },
     {
       "path": "src/delivery-estimate/editor.scss",
@@ -467,7 +467,7 @@
     },
     {
       "path": "src/free-shipping-progress/edit.js",
-      "sha256": "adf1f018c2f881c88acf5145237e357f1ff5ac23d45a651e6e76ad23738eb40f"
+      "sha256": "bb2eb86934850c99dee374bb5d83738d44c723d5a14bb3483fee8da8e812d24b"
     },
     {
       "path": "src/free-shipping-progress/editor.scss",
@@ -495,7 +495,7 @@
     },
     {
       "path": "src/product-comparison/edit.js",
-      "sha256": "141677df1fcf75859e35cc747f882ce92df8e9045f69113fcc2a65e6a6532694"
+      "sha256": "5a80bf5b497d4a8710af432374cac507e03bc6aaa21966142483b18be906859f"
     },
     {
       "path": "src/product-comparison/editor.scss",
@@ -547,7 +547,7 @@
     },
     {
       "path": "src/product-specifications/edit.js",
-      "sha256": "e54d375401b8f6e6badc04c4bc902f97bfd641eb7a219304b4bf4d324fe5b129"
+      "sha256": "bfd989fece6efb8a28c2744006ad12847f323626863ec331a6268cd30c2f2e17"
     },
     {
       "path": "src/product-specifications/editor.scss",

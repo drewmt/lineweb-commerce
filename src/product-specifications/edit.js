@@ -87,6 +87,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 					initialOpen
 				>
 					<ComboboxControl
+						__next40pxDefaultSize
 						label={ __(
 							'WooCommerce product',
 							'lineweb-commerce'
@@ -143,6 +144,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 						}
 					/>
 					<SelectControl
+						__next40pxDefaultSize
 						label={ __( 'Heading level', 'lineweb-commerce' ) }
 						value={ String( attributes.headingLevel ) }
 						options={ [ 2, 3, 4 ].map( ( level ) => ( {
