@@ -272,6 +272,68 @@ test( 'publishes a live product comparison and filters identical rows', async ( 
 	expect( browserProblems ).toEqual( [] );
 } );
 
+test( 'reuses assigned size guides and product documents in manual blocks', async ( {
+	admin,
+	editor,
+	page,
+} ) => {
+	test.setTimeout( 180_000 );
+	const browserProblems = watchBrowserProblems( page );
+	const [ starterId ] = await getDemoProductIds( page );
+
+	await admin.createNewPost( {
+		postType: 'page',
+		title: 'Reusable commerce content test',
+		showWelcomeGuide: false,
+	} );
+	await editor.insertBlock( {
+		name: 'lineweb-commerce/size-guide',
+		attributes: { align: 'wide', productId: starterId },
+	} );
+	await editor.insertBlock( {
+		name: 'lineweb-commerce/product-documents',
+		attributes: { align: 'wide', productId: starterId },
+	} );
+
+	const editorGuide = editor.canvas.locator( 'section.lwc-size-guide' );
+	const editorDocuments = editor.canvas.locator(
+		'section.lwc-product-documents'
+	);
+	await expect( editorGuide ).toContainText( 'Lineweb Demo Size Guide' );
+	await expect( editorGuide.getByRole( 'table' ) ).toBeVisible();
+	await expect( editorDocuments ).toContainText(
+		'Product installation and care guide'
+	);
+
+	const postId = await editor.publishPost();
+	await page.goto( `/?p=${ postId }` );
+	const guide = page.locator( '.wp-block-lineweb-commerce-size-guide' );
+	const documents = page.locator(
+		'.wp-block-lineweb-commerce-product-documents'
+	);
+	await expect( guide.getByRole( 'table' ) ).toBeVisible();
+	await expect( guide ).toContainText( '95–102 cm' );
+	await expect(
+		documents.getByRole( 'link', { name: /Product installation/ } )
+	).toBeVisible();
+	await expect( documents.getByText( 'Warranty information' ) ).toBeVisible();
+
+	await page.addStyleTag( {
+		content: '#wpadminbar { display: none !important; }',
+	} );
+	const featureContent = page.locator( '.wp-block-post-content' );
+	await featureContent.screenshot( {
+		path: 'artifacts-commerce/size-guide-documents-desktop.png',
+	} );
+	await page.setViewportSize( { width: 375, height: 812 } );
+	await expectNoPageOverflow( page );
+	await featureContent.screenshot( {
+		path: 'artifacts-commerce/size-guide-documents-mobile.png',
+	} );
+
+	expect( browserProblems ).toEqual( [] );
+} );
+
 test( 'updates specifications and delivery for classic and block variation events', async ( {
 	page,
 } ) => {
@@ -472,6 +534,29 @@ test( 'places useful blocks automatically on product, Mini-Cart, and Cart surfac
 	await expect( productDelivery.locator( 'time' ) ).toHaveCount( 2 );
 	await expect( productDelivery ).toContainText( 'When will it arrive?' );
 
+	const sizeGuide = storefront.locator(
+		'.lwc-auto-placement--product-size-guide'
+	);
+	await expect( sizeGuide ).toHaveCount( 1 );
+	await sizeGuide.getByRole( 'button', { name: 'View size guide' } ).click();
+	const sizeDialog = sizeGuide.getByRole( 'dialog' );
+	await expect( sizeDialog ).toBeVisible();
+	await expect( sizeDialog.getByRole( 'table' ) ).toBeVisible();
+	await sizeDialog
+		.getByRole( 'button', { name: 'Close size guide' } )
+		.click();
+	await expect( sizeDialog ).not.toBeVisible();
+
+	const documentsPlacement = storefront.locator(
+		'.lwc-auto-placement--product-documents'
+	);
+	await expect( documentsPlacement ).toHaveCount( 1 );
+	await expect(
+		documentsPlacement.getByRole( 'link', {
+			name: /Product installation/,
+		} )
+	).toBeVisible();
+
 	await storefront
 		.getByRole( 'button', { name: /Number of items in the cart:/ } )
 		.click();
@@ -542,6 +627,12 @@ test( 'fails delivery placement closed until the merchant confirms the profile',
 	).toBeChecked();
 	await expect(
 		page.locator( '#lineweb_commerce_auto_mini_cart_progress' )
+	).toBeChecked();
+	await expect(
+		page.locator( '#lineweb_commerce_auto_product_size_guide' )
+	).toBeChecked();
+	await expect(
+		page.locator( '#lineweb_commerce_auto_product_documents' )
 	).toBeChecked();
 
 	const profileConfirmation = page.locator(

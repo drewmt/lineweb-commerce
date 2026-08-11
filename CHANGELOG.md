@@ -2,6 +2,13 @@
 
 All notable changes to Lineweb Commerce Suite are documented here.
 
+## 0.7.0 — 2026-08-11
+
+- Added Smart Size Guide with reusable native-block content, product/category/global assignment priority, inline or accessible-dialog presentation, and optional add-to-cart placement.
+- Added Product Documents for reusable manuals, technical sheets, warranties, certificates, and links, with the same assignment priority, an official block-template placement, and a classic WooCommerce product tab.
+- Added secure merchant assignment controls, content-library settings, diagnostics, and direct admin destinations for both reusable libraries.
+- Kept both new automatic placements disabled by default and retained duplicate protection for manually placed blocks.
+
 ## 0.6.0 — 2026-08-05
 
 - Added manual Product Comparison for two to four catalog-visible products using one batched WooCommerce query, semantic responsive markup, product links, and differences-only filtering.

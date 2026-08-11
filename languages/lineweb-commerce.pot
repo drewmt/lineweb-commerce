@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Lineweb Commerce Suite 0.6.0\n"
+"Project-Id-Version: Lineweb Commerce Suite 0.7.0\n"
 "Report-Msgid-Bugs-To: info@lineweb.gr\n"
-"POT-Creation-Date: 2026-08-05 00:00+0000\n"
+"POT-Creation-Date: 2026-08-11 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,13 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: lineweb-commerce.php:68 includes/admin-page.php:26
-#: includes/auto-placements.php:53
+#: lineweb-commerce.php:69 includes/admin-page.php:26
+#: includes/auto-placements.php:56
 msgid "Lineweb Commerce"
 msgstr ""
 
-#: includes/admin-page.php:25 includes/admin-page.php:223
+#: includes/admin-page.php:25 includes/admin-page.php:245
 msgid "Lineweb Commerce Suite"
 msgstr ""
 
@@ -34,490 +35,624 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: includes/admin-page.php:128
+#: includes/admin-page.php:134
 #. translators: %s: feature name.
 #, php-format
 msgid "Explore %s"
 msgstr ""
 
-#: includes/admin-page.php:151
+#: includes/admin-page.php:157
 msgid "Enabled"
 msgstr ""
 
-#: includes/admin-page.php:151
+#: includes/admin-page.php:157
 msgid "Disabled"
 msgstr ""
 
-#: includes/admin-page.php:163
+#: includes/admin-page.php:169
 msgid "Ready"
 msgstr ""
 
-#: includes/admin-page.php:164
+#: includes/admin-page.php:170
 msgid "Action needed"
 msgstr ""
 
-#: includes/admin-page.php:165
+#: includes/admin-page.php:171
 msgid "Info"
 msgstr ""
 
-#: includes/admin-page.php:180
+#: includes/admin-page.php:186
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/admin-page.php:193 includes/admin-page.php:214
-#: includes/admin-page.php:292 includes/admin-page.php:310
+#: includes/admin-page.php:201 includes/admin-page.php:222
+#: includes/admin-page.php:316 includes/admin-page.php:334
 msgid "Manual block"
 msgstr ""
 
-#: includes/admin-page.php:194 includes/admin-page.php:293
+#: includes/admin-page.php:202 includes/admin-page.php:317
 msgid "Product Specifications"
 msgstr ""
 
-#: includes/admin-page.php:195
+#: includes/admin-page.php:203
 msgid "Show live SKU, stock, weight, dimensions, and visible product attributes."
 msgstr ""
 
-#: includes/admin-page.php:200
+#: includes/admin-page.php:208 includes/admin-page.php:229
 msgid "Automatic · Enabled"
 msgstr ""
 
-#: includes/admin-page.php:200 includes/admin-page.php:207
+#: includes/admin-page.php:208 includes/admin-page.php:215
 msgid "Manual only"
 msgstr ""
 
-#: includes/admin-page.php:201 includes/admin-page.php:299
+#: includes/admin-page.php:209 includes/admin-page.php:323
 msgid "Delivery Estimate"
 msgstr ""
 
-#: includes/admin-page.php:202
+#: includes/admin-page.php:210
 msgid ""
 "Give customers a stock-aware delivery window before they add a physical "
 "product to cart."
 msgstr ""
 
-#: includes/admin-page.php:207
+#: includes/admin-page.php:215
 msgid "Automatic · Cart"
 msgstr ""
 
-#: includes/admin-page.php:208 includes/admin-page.php:305
+#: includes/admin-page.php:216 includes/admin-page.php:329
 msgid "Free Shipping Progress"
 msgstr ""
 
-#: includes/admin-page.php:209
+#: includes/admin-page.php:217
 msgid ""
 "Show how much remains for free shipping in the Cart, Mini-Cart, or selected "
 "content."
 msgstr ""
 
-#: includes/admin-page.php:215 includes/admin-page.php:311
+#: includes/admin-page.php:223 includes/admin-page.php:335
 msgid "Product Comparison"
 msgstr ""
 
-#: includes/admin-page.php:216
+#: includes/admin-page.php:224
 msgid ""
 "Compare two to four catalog-visible products with live prices, "
 "availability, dimensions, and selected attributes."
 msgstr ""
 
-#: includes/admin-page.php:224
-msgid "Useful WooCommerce clarity, placed where it matters."
+#: includes/admin-page.php:229 includes/admin-page.php:236
+msgid "Manual or assigned"
 msgstr ""
 
-#: includes/admin-page.php:225
+#: includes/admin-page.php:230 includes/admin-page.php:341
+msgid "Smart Size Guide"
+msgstr ""
+
+#: includes/admin-page.php:231
 msgid ""
-"Make product facts, delivery timing, and free-shipping progress easier to "
-"understand—with automatic placements that remain under your control."
-msgstr ""
-
-#: includes/admin-page.php:228
-msgid "Placement settings"
-msgstr ""
-
-#: includes/admin-page.php:230
-msgid "Explore features"
-msgstr ""
-
-#: includes/admin-page.php:233
-msgid "Plugin status"
-msgstr ""
-
-#: includes/admin-page.php:234
-msgid "Lineweb — Creative Digital Agency"
+"Reuse one native size chart across products and categories, inline or in an "
+"accessible dialog."
 msgstr ""
 
 #: includes/admin-page.php:236
+msgid "Automatic · Product details/tab"
+msgstr ""
+
+#: includes/admin-page.php:237 includes/admin-page.php:347
+msgid "Product Documents"
+msgstr ""
+
+#: includes/admin-page.php:238
+msgid ""
+"Reuse manuals, technical sheets, warranty files, and downloads without "
+"duplicating them per product."
+msgstr ""
+
+#: includes/admin-page.php:246
+msgid "Useful WooCommerce clarity, placed where it matters."
+msgstr ""
+
+#: includes/admin-page.php:247
+msgid ""
+"Make product facts, delivery, sizing, documents, and free-shipping progress "
+"easier to understand—with placements that remain under your control."
+msgstr ""
+
+#: includes/admin-page.php:250
+msgid "Placement settings"
+msgstr ""
+
+#: includes/admin-page.php:252
+msgid "Explore features"
+msgstr ""
+
+#: includes/admin-page.php:255
+msgid "Plugin status"
+msgstr ""
+
+#: includes/admin-page.php:256
+msgid "Lineweb — Creative Digital Agency"
+msgstr ""
+
+#: includes/admin-page.php:258
 msgid "Commerce Suite is active"
 msgstr ""
 
-#: includes/admin-page.php:237
+#: includes/admin-page.php:259
 #. translators: %s: plugin version.
 #, php-format
 msgid "Version %s · WooCommerce-native"
 msgstr ""
 
-#: includes/admin-page.php:242
+#: includes/admin-page.php:264
 msgid "Suite summary"
 msgstr ""
 
-#: includes/admin-page.php:243
-msgid "4 practical blocks"
+#: includes/admin-page.php:265
+msgid "6 practical blocks"
 msgstr ""
 
-#: includes/admin-page.php:243
-msgid "Product, delivery, comparison, and cart"
+#: includes/admin-page.php:265
+msgid "Product, delivery, sizing, documents, comparison, and cart"
 msgstr ""
 
-#: includes/admin-page.php:244
+#: includes/admin-page.php:266
 #. translators: %d: enabled placement count.
 #, php-format
-msgid "%d of 3 automatic"
+msgid "%d of 5 automatic"
 msgstr ""
 
-#: includes/admin-page.php:244
+#: includes/admin-page.php:266
 msgid "Live placement status"
 msgstr ""
 
-#: includes/admin-page.php:245
+#: includes/admin-page.php:267
 msgid "Woo-owned data"
 msgstr ""
 
-#: includes/admin-page.php:245
+#: includes/admin-page.php:267
 msgid "No copied catalog facts"
 msgstr ""
 
-#: includes/admin-page.php:250
+#: includes/admin-page.php:272
 msgid "Features customers can actually use"
 msgstr ""
 
-#: includes/admin-page.php:251
+#: includes/admin-page.php:273
 msgid ""
 "Open a feature to see whether it appears automatically, where it belongs, "
 "and what the merchant controls."
 msgstr ""
 
-#: includes/admin-page.php:262
+#: includes/admin-page.php:284
 msgid "Automatic placement status"
 msgstr ""
 
-#: includes/admin-page.php:263
+#: includes/admin-page.php:285
 msgid ""
 "These integrations use official WooCommerce positions. Change them at any "
 "time without editing a page or template."
 msgstr ""
 
-#: includes/admin-page.php:266 includes/auto-placements.php:171
+#: includes/admin-page.php:288 includes/auto-placements.php:198
 msgid "Product delivery estimate"
 msgstr ""
 
-#: includes/admin-page.php:266
+#: includes/admin-page.php:288
 msgid "Selected, but paused until the global profile is confirmed."
 msgstr ""
 
-#: includes/admin-page.php:266
+#: includes/admin-page.php:288
 msgid "After the add-to-cart area on physical product pages."
 msgstr ""
 
-#: includes/admin-page.php:267 includes/auto-placements.php:178
+#: includes/admin-page.php:289 includes/auto-placements.php:205
+msgid "Product size guide"
+msgstr ""
+
+#: includes/admin-page.php:289
+msgid "A dialog button after add to cart when an assigned guide exists."
+msgstr ""
+
+#: includes/admin-page.php:290
+msgid "Product documents"
+msgstr ""
+
+#: includes/admin-page.php:290
+msgid ""
+"After Product Details in block templates, or as a Downloads & documents tab "
+"in classic templates."
+msgstr ""
+
+#: includes/admin-page.php:291 includes/auto-placements.php:219
 msgid "Cart free-shipping progress"
 msgstr ""
 
-#: includes/admin-page.php:267
+#: includes/admin-page.php:291
 msgid "Inside Cart totals, immediately before the checkout action."
 msgstr ""
 
-#: includes/admin-page.php:268 includes/auto-placements.php:185
+#: includes/admin-page.php:292 includes/auto-placements.php:226
 msgid "Mini-Cart free-shipping progress"
 msgstr ""
 
-#: includes/admin-page.php:268
+#: includes/admin-page.php:292
 msgid "Between Mini-Cart items and its action buttons."
 msgstr ""
 
-#: includes/admin-page.php:271
+#: includes/admin-page.php:295
 msgid "Manage placements"
 msgstr ""
 
-#: includes/admin-page.php:277
+#: includes/admin-page.php:301
 msgid "Merchant diagnostics"
 msgstr ""
 
-#: includes/admin-page.php:278
+#: includes/admin-page.php:302
 msgid ""
 "Read-only checks explain what is configured, paused, duplicated, or "
 "unsupported without changing store data."
 msgstr ""
 
-#: includes/admin-page.php:287
+#: includes/admin-page.php:311
 msgid "Where each feature belongs"
 msgstr ""
 
-#: includes/admin-page.php:288
+#: includes/admin-page.php:312
 msgid ""
 "Automatic features work immediately. Manual blocks remain available for "
 "product templates, landing pages, buying guides, posts, and pages."
 msgstr ""
 
-#: includes/admin-page.php:294
+#: includes/admin-page.php:318
 msgid ""
 "Use it when you want a custom, compact presentation instead of duplicating "
 "WooCommerce Additional Information automatically."
 msgstr ""
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Current or selected product"
 msgstr ""
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Live catalog facts through WooCommerce"
 msgstr ""
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Useful in templates, guides, pages, and posts"
 msgstr ""
 
-#: includes/admin-page.php:298 includes/admin-page.php:304
+#: includes/admin-page.php:322 includes/admin-page.php:328
 msgid "Automatic and manual"
 msgstr ""
 
-#: includes/admin-page.php:300
+#: includes/admin-page.php:324
 msgid ""
 "The automatic card appears after add to cart for physical products. Insert "
 "it manually when a landing page needs the same clarity."
 msgstr ""
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Stock and backorder aware"
 msgstr ""
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Business days, cutoff time, and holidays"
 msgstr ""
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Uses the WordPress timezone"
 msgstr ""
 
-#: includes/admin-page.php:306
+#: includes/admin-page.php:330
 msgid ""
 "The Cart and Mini-Cart placements follow the live customer cart. A manual "
 "block is also available for selected content."
 msgstr ""
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Automatic shipping-zone threshold"
 msgstr ""
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Live Store API updates"
 msgstr ""
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Respects WooCommerce subtotal and coupon policy"
 msgstr ""
 
-#: includes/admin-page.php:312
+#: includes/admin-page.php:336
 msgid ""
 "Use it in buying guides, posts, pages, or product content when shoppers "
 "need a factual side-by-side view."
 msgstr ""
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "Two to four live, catalog-visible products"
 msgstr ""
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "WooCommerce prices, availability, dimensions, and visible attributes"
 msgstr ""
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "Responsive table and differences-only view"
 msgstr ""
 
-#: includes/admin-page.php:320
+#: includes/admin-page.php:340 includes/admin-page.php:346
+msgid "Reusable and optional automatic placement"
+msgstr ""
+
+#: includes/admin-page.php:342
+msgid ""
+"Build the guide with native Table, Image, Heading, List, or Details blocks, "
+"then assign it once instead of copying size data into every product."
+msgstr ""
+
+#: includes/admin-page.php:343 includes/admin-page.php:349
+msgid "Product, category, and global fallback priority"
+msgstr ""
+
+#: includes/admin-page.php:343
+msgid "Inline layout or keyboard-accessible dialog"
+msgstr ""
+
+#: includes/admin-page.php:343
+msgid "Automatic placement starts disabled"
+msgstr ""
+
+#: includes/admin-page.php:348
+msgid ""
+"Create a reusable set with native File and content blocks for manuals, "
+"specifications, warranties, certificates, and supporting links."
+msgstr ""
+
+#: includes/admin-page.php:349
+msgid "Official Product Details placement or classic product tab"
+msgstr ""
+
+#: includes/admin-page.php:349
+msgid "Manual block for buying guides and landing pages"
+msgstr ""
+
+#: includes/admin-page.php:356
 msgid "Your quickest workflow"
 msgstr ""
 
-#: includes/admin-page.php:321
+#: includes/admin-page.php:357
 msgid ""
 "Automatic placements need no page editing. Use Gutenberg only when you want "
 "a block in an additional location."
 msgstr ""
 
-#: includes/admin-page.php:324
+#: includes/admin-page.php:360
 msgid "Review placements"
 msgstr ""
 
-#: includes/admin-page.php:324
+#: includes/admin-page.php:360
 msgid "Confirm the product, Cart, and Mini-Cart integrations."
 msgstr ""
 
-#: includes/admin-page.php:325
-msgid "Check store data"
+#: includes/admin-page.php:361
+msgid "Create reusable content"
 msgstr ""
 
-#: includes/admin-page.php:325
-msgid "Make sure product dimensions and free-shipping rules are complete."
+#: includes/admin-page.php:361
+msgid ""
+"Add size guides or document sets, then assign them globally, by category, "
+"or per product."
 msgstr ""
 
-#: includes/admin-page.php:326
+#: includes/admin-page.php:362
 msgid "Add manual blocks"
 msgstr ""
 
-#: includes/admin-page.php:326
+#: includes/admin-page.php:362
 msgid "Use the editor for landing pages, buying guides, or custom product content."
 msgstr ""
 
-#: includes/admin-page.php:329
+#: includes/admin-page.php:365
 msgid "View products"
 msgstr ""
 
-#: includes/admin-page.php:330
+#: includes/admin-page.php:366
+msgid "Manage size guides"
+msgstr ""
+
+#: includes/admin-page.php:367
+msgid "Manage document sets"
+msgstr ""
+
+#: includes/admin-page.php:368
 msgid "Create a landing page"
 msgstr ""
 
-#: includes/admin-page.php:331
+#: includes/admin-page.php:369
 msgid "Preview Cart"
 msgstr ""
 
-#: includes/admin-page.php:339
+#: includes/admin-page.php:377
 msgid "Built by Lineweb"
 msgstr ""
 
-#: includes/admin-page.php:339
+#: includes/admin-page.php:377
 msgid "Custom websites, software, and practical automation · Thessaloniki, Greece"
 msgstr ""
 
-#: includes/auto-placements.php:73 includes/diagnostics.php:41 src/delivery-estimate/edit.js:103
+#: includes/auto-placements.php:76 includes/diagnostics.php:41 src/delivery-estimate/edit.js:103
 msgid "Global delivery profile"
 msgstr ""
 
-#: includes/auto-placements.php:74
+#: includes/auto-placements.php:77
 msgid ""
 "Used by automatic Delivery Estimate placements and by manual blocks set to "
 "Global profile. Review every value before confirming it."
 msgstr ""
 
-#: includes/auto-placements.php:79
+#: includes/auto-placements.php:82
 msgid "Delivery range"
 msgstr ""
 
-#: includes/auto-placements.php:80 src/delivery-estimate/edit.js:132
+#: includes/auto-placements.php:83 src/delivery-estimate/edit.js:132
 msgid "Minimum business days"
 msgstr ""
 
-#: includes/auto-placements.php:87 src/delivery-estimate/edit.js:150
+#: includes/auto-placements.php:90 src/delivery-estimate/edit.js:150
 msgid "Maximum business days"
 msgstr ""
 
-#: includes/auto-placements.php:94 src/delivery-estimate/edit.js:162
+#: includes/auto-placements.php:97 src/delivery-estimate/edit.js:162
 msgid "Daily cutoff hour"
 msgstr ""
 
-#: includes/auto-placements.php:95
+#: includes/auto-placements.php:98
 msgid "Store-local hour from 0 to 23."
 msgstr ""
 
-#: includes/auto-placements.php:102
+#: includes/auto-placements.php:105
 msgid "Working days"
 msgstr ""
 
-#: includes/auto-placements.php:108
+#: includes/auto-placements.php:111
 msgid "Monday"
 msgstr ""
 
-#: includes/auto-placements.php:109
+#: includes/auto-placements.php:112
 msgid "Tuesday"
 msgstr ""
 
-#: includes/auto-placements.php:110
+#: includes/auto-placements.php:113
 msgid "Wednesday"
 msgstr ""
 
-#: includes/auto-placements.php:111
+#: includes/auto-placements.php:114
 msgid "Thursday"
 msgstr ""
 
-#: includes/auto-placements.php:112
+#: includes/auto-placements.php:115
 msgid "Friday"
 msgstr ""
 
-#: includes/auto-placements.php:113
+#: includes/auto-placements.php:116
 msgid "Saturday"
 msgstr ""
 
-#: includes/auto-placements.php:114
+#: includes/auto-placements.php:117
 msgid "Sunday"
 msgstr ""
 
-#: includes/auto-placements.php:118
+#: includes/auto-placements.php:121
 msgid "Store holidays"
 msgstr ""
 
-#: includes/auto-placements.php:119
+#: includes/auto-placements.php:122
 msgid "Comma-separated YYYY-MM-DD dates. Invalid values are ignored."
 msgstr ""
 
-#: includes/auto-placements.php:126
+#: includes/auto-placements.php:129
 msgid "Backorders"
 msgstr ""
 
-#: includes/auto-placements.php:131
+#: includes/auto-placements.php:134
 msgid "Show the backorder message"
 msgstr ""
 
-#: includes/auto-placements.php:132
+#: includes/auto-placements.php:135
 msgid "Show a delayed delivery window"
 msgstr ""
 
-#: includes/auto-placements.php:133 includes/auto-placements.php:150
+#: includes/auto-placements.php:136 includes/auto-placements.php:153
 msgid "Hide the estimate"
 msgstr ""
 
-#: includes/auto-placements.php:137
+#: includes/auto-placements.php:140
 msgid "Backorder extra days"
 msgstr ""
 
-#: includes/auto-placements.php:144
+#: includes/auto-placements.php:147
 msgid "Out-of-stock products"
 msgstr ""
 
-#: includes/auto-placements.php:149
+#: includes/auto-placements.php:152
 msgid "Show the out-of-stock message"
 msgstr ""
 
-#: includes/auto-placements.php:154
+#: includes/auto-placements.php:157
 msgid "Confirm profile"
 msgstr ""
 
-#: includes/auto-placements.php:155
+#: includes/auto-placements.php:158
 msgid "I have checked these delivery rules and approve their storefront use."
 msgstr ""
 
-#: includes/auto-placements.php:165
+#: includes/auto-placements.php:168
+msgid "Product content library"
+msgstr ""
+
+#: includes/auto-placements.php:169
+msgid ""
+"Choose optional store-wide fallbacks. Product overrides and category "
+"assignments take priority."
+msgstr ""
+
+#: includes/auto-placements.php:174
+msgid "Default size guide"
+msgstr ""
+
+#: includes/auto-placements.php:178 includes/auto-placements.php:185
+msgid "No global default"
+msgstr ""
+
+#: includes/auto-placements.php:181
+msgid "Default document set"
+msgstr ""
+
+#: includes/auto-placements.php:192
 msgid "Automatic placements"
 msgstr ""
 
-#: includes/auto-placements.php:166
+#: includes/auto-placements.php:193
 msgid ""
 "Useful blocks appear at WooCommerce conversion points automatically. "
 "Disable a placement here when a theme or custom template already provides "
 "it."
 msgstr ""
 
-#: includes/auto-placements.php:172
+#: includes/auto-placements.php:199
 msgid "Show Delivery Estimate after the add-to-cart area on physical product pages."
 msgstr ""
 
-#: includes/auto-placements.php:179
+#: includes/auto-placements.php:206
+msgid ""
+"Show a size-guide button immediately after the add-to-cart form when a "
+"guide matches the product."
+msgstr ""
+
+#: includes/auto-placements.php:212
+msgid "Product documents tab"
+msgstr ""
+
+#: includes/auto-placements.php:213
+msgid ""
+"Show Product Documents after Product Details in block templates, or add a "
+"Downloads & documents tab in classic templates, when a document set matches."
+msgstr ""
+
+#: includes/auto-placements.php:220
 msgid ""
 "Show Free Shipping Progress before checkout in the official Cart block or "
 "in the classic cart."
 msgstr ""
 
-#: includes/auto-placements.php:186
+#: includes/auto-placements.php:227
 msgid ""
 "Show Free Shipping Progress between the Mini-Cart items and its action "
 "buttons."
+msgstr ""
+
+#: includes/auto-placements.php:678
+msgid "Downloads & documents"
 msgstr ""
 
 #: includes/commerce-helpers.php:175 src/product-specifications/edit.js:31
@@ -566,6 +701,108 @@ msgstr ""
 msgid "Whether displayed product subtotals include tax."
 msgstr ""
 
+#: includes/content-library.php:18
+msgid "Size Guide"
+msgstr ""
+
+#: includes/content-library.php:19
+msgid "Size Guides"
+msgstr ""
+
+#: includes/content-library.php:24
+msgid "Document Set"
+msgstr ""
+
+#: includes/content-library.php:25
+msgid "Document Sets"
+msgstr ""
+
+#: includes/content-library.php:58
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#: includes/content-library.php:60
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: includes/content-library.php:62
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#: includes/content-library.php:64
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Preview %s"
+msgstr ""
+
+#: includes/content-library.php:66
+#. translators: %s: plural content library item label.
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#: includes/content-library.php:68
+#. translators: %s: lowercase plural content library item label.
+#, php-format
+msgid "No %s found."
+msgstr ""
+
+#: includes/content-library.php:70
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "%s published."
+msgstr ""
+
+#: includes/content-library.php:72
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "%s updated."
+msgstr ""
+
+#: includes/content-library.php:118
+msgid "Product assignment"
+msgstr ""
+
+#: includes/content-library.php:128
+msgid "Lineweb Commerce content"
+msgstr ""
+
+#: includes/content-library.php:143
+msgid "Use as a category default. A product-level selection always wins."
+msgstr ""
+
+#: includes/content-library.php:144
+msgid "Choose product categories"
+msgstr ""
+
+#: includes/content-library.php:151
+msgid ""
+"Use Order in Page Attributes to choose which category default wins when "
+"several match."
+msgstr ""
+
+#: includes/content-library.php:207 src/size-guide/edit.js:79
+msgid "Size guide"
+msgstr ""
+
+#: includes/content-library.php:208 src/product-documents/edit.js:84
+msgid "Document set"
+msgstr ""
+
+#: includes/content-library.php:215
+msgid "Automatic: category or global default"
+msgstr ""
+
+#: includes/content-library.php:222
+msgid "Product overrides take priority over category and global defaults."
+msgstr ""
+
 #: includes/decision-helpers.php:228 includes/decision-helpers.php:229
 msgid "Not enough reviewed criteria"
 msgstr ""
@@ -592,42 +829,64 @@ msgid ""
 "empty."
 msgstr ""
 
-#: includes/diagnostics.php:61
+#: includes/diagnostics.php:67
 msgid "Duplicate protection"
 msgstr ""
 
-#: includes/diagnostics.php:63
+#: includes/diagnostics.php:69
 msgid ""
 "A manual block overlaps an enabled placement. Runtime duplicate protection "
 "will keep only one output."
 msgstr ""
 
-#: includes/diagnostics.php:64
+#: includes/diagnostics.php:70
 msgid "No overlapping manual and automatic placement was detected."
 msgstr ""
 
-#: includes/diagnostics.php:77
+#: includes/diagnostics.php:75
+msgid "Size-guide library"
+msgstr ""
+
+#: includes/diagnostics.php:76
+msgid "Product-document library"
+msgstr ""
+
+#: includes/diagnostics.php:85
+msgid "Automatic placement is enabled, but no published reusable entry exists yet."
+msgstr ""
+
+#: includes/diagnostics.php:88
+#. translators: %d: number of published reusable entries.
+#, php-format
+msgid "%d published reusable entry is available."
+msgid_plural "%d published reusable entries are available."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/diagnostics.php:104
 msgid "Product type coverage"
 msgstr ""
 
-#: includes/diagnostics.php:79
+#: includes/diagnostics.php:106
 msgid "No published grouped or external products were detected."
 msgstr ""
 
-#: includes/diagnostics.php:80
+#: includes/diagnostics.php:107
 msgid ""
 "Grouped or external products exist. Delivery placement supports physical "
 "purchasable products; comparison still shows their catalog facts."
 msgstr ""
 
-#: includes/diagnostics.php:85
+#: includes/diagnostics.php:112
 msgid "Actual placement locations"
 msgstr ""
 
-#: includes/diagnostics.php:86
+#: includes/diagnostics.php:113
 msgid ""
-"Delivery: product add-to-cart area. Progress: Cart checkout action, Cart "
-"fallback, Mini-Cart block, and classic Mini-Cart widget."
+"Delivery and size guide: product add-to-cart area. Documents: after Product "
+"Details in block templates or a product tab in classic templates. Progress: "
+"Cart checkout action, Cart fallback, Mini-Cart block, and classic Mini-Cart "
+"widget."
 msgstr ""
 
 #: src/decision-room/render.php:56
@@ -751,6 +1010,14 @@ msgstr ""
 msgid "Not available"
 msgstr ""
 
+#: src/size-guide/render.php:21
+msgid "View size guide"
+msgstr ""
+
+#: src/size-guide/render.php:27
+msgid "Close size guide"
+msgstr ""
+
 #: src/decision-room/edit.js:112 src/shared/product-catalog.js:53
 msgid "WooCommerce products could not be loaded."
 msgstr ""
@@ -791,7 +1058,7 @@ msgstr ""
 msgid "Document structure"
 msgstr ""
 
-#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:223 src/product-comparison/edit.js:224 src/product-specifications/edit.js:146
+#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:223 src/product-comparison/edit.js:224 src/product-documents/edit.js:122 src/product-specifications/edit.js:146 src/size-guide/edit.js:139
 msgid "Heading level"
 msgstr ""
 
@@ -891,11 +1158,11 @@ msgstr ""
 msgid "Product source"
 msgstr ""
 
-#: src/delivery-estimate/edit.js:71 src/product-specifications/edit.js:90
+#: src/delivery-estimate/edit.js:71 src/product-documents/edit.js:63 src/product-specifications/edit.js:90 src/size-guide/edit.js:58
 msgid "WooCommerce product"
 msgstr ""
 
-#: src/delivery-estimate/edit.js:75 src/product-specifications/edit.js:94
+#: src/delivery-estimate/edit.js:75 src/product-documents/edit.js:67 src/product-specifications/edit.js:94 src/size-guide/edit.js:62
 msgid "Leave empty on a product page to use the current product."
 msgstr ""
 
@@ -1024,6 +1291,44 @@ msgstr ""
 msgid "Select at least two products to build the live comparison."
 msgstr ""
 
+#: src/product-documents/edit.js:59
+msgid "Document source"
+msgstr ""
+
+#: src/product-documents/edit.js:85 src/size-guide/edit.js:80
+msgid "Automatic uses the product override, category match, then global default."
+msgstr ""
+
+#: src/product-documents/edit.js:92 src/size-guide/edit.js:87
+msgid "Automatic assignment"
+msgstr ""
+
+#: src/product-documents/edit.js:102 src/size-guide/edit.js:95
+msgid "Presentation"
+msgstr ""
+
+#: src/product-documents/edit.js:104
+msgid "Show heading"
+msgstr ""
+
+#: src/product-documents/edit.js:112 src/size-guide/edit.js:119
+msgid "Custom heading"
+msgstr ""
+
+#: src/product-documents/edit.js:113
+msgid "Leave empty to use the reusable document-set title."
+msgstr ""
+
+#: src/product-documents/edit.js:138
+msgid ""
+"Choose a document set, choose a product, or place the block in a product "
+"template."
+msgstr ""
+
+#: src/product-documents/edit.js:148
+msgid "No published document set matches this selection yet."
+msgstr ""
+
 #: src/product-specifications/edit.js:117
 msgid "Visible details"
 msgstr ""
@@ -1050,4 +1355,40 @@ msgstr ""
 
 #: src/product-specifications/edit.js:193
 msgid "This product has no visible specifications yet."
+msgstr ""
+
+#: src/shared/server-preview.js:37
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: src/size-guide/edit.js:55
+msgid "Guide source"
+msgstr ""
+
+#: src/size-guide/edit.js:98
+msgid "Display"
+msgstr ""
+
+#: src/size-guide/edit.js:102
+msgid "Inline guide"
+msgstr ""
+
+#: src/size-guide/edit.js:106
+msgid "Button and dialog"
+msgstr ""
+
+#: src/size-guide/edit.js:120
+msgid "Leave empty to use the reusable guide title."
+msgstr ""
+
+#: src/size-guide/edit.js:130
+msgid "Button label"
+msgstr ""
+
+#: src/size-guide/edit.js:155
+msgid "Choose a guide, choose a product, or place the block in a product template."
+msgstr ""
+
+#: src/size-guide/edit.js:165
+msgid "No published size guide matches this selection yet."
 msgstr ""

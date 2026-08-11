@@ -1,17 +1,22 @@
 {
   "name": "lineweb-commerce",
-  "version": "0.6.0",
-  "releaseDate": "2026-08-05 00:00+0000",
-  "description": "Practical product, delivery, and cart blocks for WooCommerce.",
+  "version": "0.7.0",
+  "releaseDate": "2026-08-11 00:00+0000",
+  "description": "Practical product, delivery, sizing, documents, comparison, and cart tools for WooCommerce.",
   "author": "Lineweb",
   "license": "GPL-2.0-or-later",
   "main": "build/product-specifications/index.js",
   "scripts": {
     "build": "wp-scripts build --experimental-modules --blocks-manifest && node tools/normalize-generated.mjs",
+    "env:activate": "wp-env run cli wp plugin activate woocommerce lineweb-commerce",
+    "env:seed": "wp-env run cli wp eval-file /var/www/html/wp-content/plugins/lineweb-commerce/tools/seed-demo.php",
+    "env:start": "wp-env start",
+    "env:stop": "wp-env stop",
     "format": "wp-scripts format",
     "lint:css": "wp-scripts lint-style",
     "lint:js": "wp-scripts lint-js",
-    "lint:php": "find . -path ./build -prune -o -name '*.php' -exec php -l {} +",
+    "lint:php": "find . -path ./node_modules -prune -o -path ./build -prune -o -name '*.php' -exec php -l {} +",
+    "lockfile:sanitize": "node tools/sanitize-package-lock.mjs",
     "plugin-zip": "wp-scripts plugin-zip",
     "start": "wp-scripts start --experimental-modules --blocks-manifest",
     "test:e2e": "WP_BASE_URL=http://localhost:8888 wp-scripts test-e2e",
@@ -37,6 +42,7 @@
   "devDependencies": {
     "@playwright/test": "^1.62.1",
     "@wordpress/e2e-test-utils-playwright": "^1.52.0",
+    "@wordpress/env": "latest",
     "@wordpress/scripts": "^34.0.0"
   }
 }

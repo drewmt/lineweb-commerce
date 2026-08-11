@@ -1,28 +1,30 @@
 === Lineweb Commerce Suite ===
 Contributors: lineweb
-Tags: woocommerce, product comparison, delivery estimate, free shipping, product specifications
+Tags: woocommerce, size chart, product documents, delivery estimate, product comparison
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 8.3
 Requires Plugins: woocommerce
 WC requires at least: 10.8
 WC tested up to: 10.9
-Stable tag: 0.6.0
+Stable tag: 0.7.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Useful WooCommerce blocks for product facts, delivery, comparison, and free-shipping progress.
+Useful WooCommerce tools for product facts, delivery, size guides, documents, comparison, and free-shipping progress.
 
 == Description ==
 
-Lineweb Commerce Suite adds four focused Gutenberg blocks and places selected conversion-critical ones automatically:
+Lineweb Commerce Suite adds six focused Gutenberg blocks and places selected conversion-critical ones automatically:
 
 * Product Specifications shows SKU, current availability, weight, dimensions, and visible WooCommerce attributes.
 * Delivery Estimate uses a merchant-confirmed global profile or an explicit local override.
 * Free Shipping Progress shows the live cart amount remaining before free shipping.
 * Product Comparison shows two to four catalog-visible products with live prices, availability, dimensions, selected attributes, links, and a differences-only view.
+* Smart Size Guide reuses native-block size charts through product, category, and global assignment, with inline or accessible-dialog presentation.
+* Product Documents reuses manuals, technical sheets, warranties, certificates, and links through the same assignment priority.
 
-Delivery Estimate is not shown automatically until a merchant reviews and confirms the global delivery profile. Free Shipping Progress can appear before checkout in the official Cart and between items and actions in the Mini-Cart when a matching WooCommerce rule exists. Existing placement selections survive upgrades, future placements default off, and manual blocks are respected to prevent duplicates.
+Delivery Estimate is not shown automatically until a merchant reviews and confirms the global delivery profile. Smart Size Guide and Product Documents automatic placements start disabled. Free Shipping Progress can appear before checkout in the official Cart and between items and actions in the Mini-Cart when a matching WooCommerce rule exists. Existing placement selections survive upgrades, and manual blocks are respected to prevent duplicates.
 
 Product data stays in WooCommerce. The product blocks can use a selected product or the current product in a product template. Free Shipping Progress can detect the matching WooCommerce free-shipping method or use a manual threshold.
 
@@ -36,7 +38,8 @@ The plugin uses semantic server-rendered HTML, responsive layouts, and a small S
 4. Open WooCommerce > Lineweb Commerce for the feature guide, live placement status, and quick actions.
 5. Configure a WooCommerce free-shipping method with a minimum amount if you want automatic progress on Cart and Mini-Cart.
 6. Review and confirm the global delivery profile, then review automatic placements under WooCommerce > Settings > Products > Lineweb Commerce.
-7. Use the Lineweb Commerce block category only when you want a custom placement or a product-specific block in other content.
+7. Create reusable content under Products > Size Guides or Products > Document Sets and assign it globally, by category, or per product.
+8. Use the Lineweb Commerce block category when you want a custom placement in a product, post, page, or buying guide.
 
 Product Specifications and Delivery Estimate can use the current product in a product template or an explicitly selected product in a post or page. Product Comparison can be added manually to a page, post, product, or buying guide.
 
@@ -66,6 +69,10 @@ No. It adds no tracking, fingerprint, lead form, account, cookie of its own, or 
 
 On supported classic and block product forms, Product Specifications and Delivery Estimate update from the selected variation data. Test the active theme and any customized product form before release.
 
+= How are size guides and documents assigned? =
+
+An explicit choice in a manual block wins first, followed by the product override, the highest-priority matching product category, and finally the optional global default. The automatic placement renders nothing when no published entry matches.
+
 == Privacy ==
 
 The plugin reads the WooCommerce product and cart data needed for the visible feature. It does not create a visitor profile, send telemetry, add tracking cookies, or write orders, inventory, payments, shipping methods, fees, or discounts.
@@ -82,6 +89,8 @@ Free Shipping Progress uses the WooCommerce Store API and normal WooCommerce car
 2. Live WooCommerce product specifications followed by a delivery estimate based on a confirmed merchant profile.
 3. Product Comparison showing three catalog products in a responsive table with a differences-only control.
 4. Free Shipping Progress placed in Cart totals immediately before the checkout action.
+5. Reusable Smart Size Guide and Product Documents rendered together on desktop.
+6. Smart Size Guide and Product Documents in a touch-friendly 375px mobile layout.
 
 == Support and Security ==
 
@@ -90,6 +99,12 @@ Support covers reproducible plugin defects on the WordPress, WooCommerce, and PH
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/ and include the plugin name, affected version, reproduction steps, and impact. Do not post credentials, customer data, or a production database export.
 
 == Changelog ==
+
+= 0.7.0 =
+
+* Added reusable Smart Size Guides with native-block content, product/category/global assignment, inline and accessible-dialog layouts, and optional add-to-cart placement.
+* Added reusable Product Documents with manuals, technical files, warranties, certificates, links, an official block-template placement, and a classic WooCommerce product tab.
+* Added merchant assignment controls, library settings, diagnostics, and safe disabled-by-default automatic placements.
 
 = 0.6.0 =
 

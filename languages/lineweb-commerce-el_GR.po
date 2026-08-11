@@ -1,10 +1,10 @@
 # Greek translation maintained by Lineweb <info@lineweb.gr>.
 msgid ""
 msgstr ""
-"Project-Id-Version: Lineweb Commerce Suite 0.6.0\n"
+"Project-Id-Version: Lineweb Commerce Suite 0.7.0\n"
 "Report-Msgid-Bugs-To: info@lineweb.gr\n"
-"POT-Creation-Date: 2026-08-05 00:00+0000\n"
-"PO-Revision-Date: 2026-08-05 00:00+0000\n"
+"POT-Creation-Date: 2026-08-11 00:00+0000\n"
+"PO-Revision-Date: 2026-08-11 00:00+0000\n"
 "Last-Translator: Lineweb <info@lineweb.gr>\n"
 "Language-Team: Greek\n"
 "Language: el_GR\n"
@@ -14,12 +14,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lineweb reviewed localization map\n"
 
-#: lineweb-commerce.php:68 includes/admin-page.php:26
-#: includes/auto-placements.php:53
+#: lineweb-commerce.php:69 includes/admin-page.php:26
+#: includes/auto-placements.php:56
 msgid "Lineweb Commerce"
 msgstr "Lineweb Commerce"
 
-#: includes/admin-page.php:25 includes/admin-page.php:223
+#: includes/admin-page.php:25 includes/admin-page.php:245
 msgid "Lineweb Commerce Suite"
 msgstr "Lineweb Commerce Suite"
 
@@ -31,64 +31,64 @@ msgstr "Εξερεύνηση σουίτας"
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: includes/admin-page.php:128
+#: includes/admin-page.php:134
 #. translators: %s: feature name.
 #, php-format
 msgid "Explore %s"
 msgstr "Εξερεύνηση: %s"
 
-#: includes/admin-page.php:151
+#: includes/admin-page.php:157
 msgid "Enabled"
 msgstr "Ενεργό"
 
-#: includes/admin-page.php:151
+#: includes/admin-page.php:157
 msgid "Disabled"
 msgstr "Απενεργοποιημένο"
 
-#: includes/admin-page.php:163
+#: includes/admin-page.php:169
 msgid "Ready"
 msgstr "Έτοιμο"
 
-#: includes/admin-page.php:164
+#: includes/admin-page.php:170
 msgid "Action needed"
 msgstr "Απαιτείται ενέργεια"
 
-#: includes/admin-page.php:165
+#: includes/admin-page.php:171
 msgid "Info"
 msgstr "Πληροφορία"
 
-#: includes/admin-page.php:180
+#: includes/admin-page.php:186
 msgid "You do not have permission to access this page."
 msgstr "Δεν έχετε δικαίωμα πρόσβασης σε αυτή τη σελίδα."
 
-#: includes/admin-page.php:193 includes/admin-page.php:214
-#: includes/admin-page.php:292 includes/admin-page.php:310
+#: includes/admin-page.php:201 includes/admin-page.php:222
+#: includes/admin-page.php:316 includes/admin-page.php:334
 msgid "Manual block"
 msgstr "Χειροκίνητο block"
 
-#: includes/admin-page.php:194 includes/admin-page.php:293
+#: includes/admin-page.php:202 includes/admin-page.php:317
 msgid "Product Specifications"
 msgstr "Προδιαγραφές προϊόντος"
 
-#: includes/admin-page.php:195
+#: includes/admin-page.php:203
 msgid "Show live SKU, stock, weight, dimensions, and visible product attributes."
 msgstr ""
 "Εμφανίστε ζωντανά το SKU, το απόθεμα, το βάρος, τις διαστάσεις και τα ορατά "
 "χαρακτηριστικά προϊόντος."
 
-#: includes/admin-page.php:200
+#: includes/admin-page.php:208 includes/admin-page.php:229
 msgid "Automatic · Enabled"
 msgstr "Αυτόματο · Ενεργό"
 
-#: includes/admin-page.php:200 includes/admin-page.php:207
+#: includes/admin-page.php:208 includes/admin-page.php:215
 msgid "Manual only"
 msgstr "Μόνο χειροκίνητα"
 
-#: includes/admin-page.php:201 includes/admin-page.php:299
+#: includes/admin-page.php:209 includes/admin-page.php:323
 msgid "Delivery Estimate"
 msgstr "Εκτίμηση παράδοσης"
 
-#: includes/admin-page.php:202
+#: includes/admin-page.php:210
 msgid ""
 "Give customers a stock-aware delivery window before they add a physical "
 "product to cart."
@@ -96,15 +96,15 @@ msgstr ""
 "Δώστε στους πελάτες ένα εύρος παράδοσης που λαμβάνει υπόψη το απόθεμα, πριν "
 "προσθέσουν ένα φυσικό προϊόν στο καλάθι."
 
-#: includes/admin-page.php:207
+#: includes/admin-page.php:215
 msgid "Automatic · Cart"
 msgstr "Αυτόματο · Καλάθι"
 
-#: includes/admin-page.php:208 includes/admin-page.php:305
+#: includes/admin-page.php:216 includes/admin-page.php:329
 msgid "Free Shipping Progress"
 msgstr "Πρόοδος δωρεάν αποστολής"
 
-#: includes/admin-page.php:209
+#: includes/admin-page.php:217
 msgid ""
 "Show how much remains for free shipping in the Cart, Mini-Cart, or selected "
 "content."
@@ -112,11 +112,11 @@ msgstr ""
 "Εμφανίστε πόσο απομένει για δωρεάν αποστολή στο Καλάθι, το Mini-Cart ή σε "
 "επιλεγμένο περιεχόμενο."
 
-#: includes/admin-page.php:215 includes/admin-page.php:311
+#: includes/admin-page.php:223 includes/admin-page.php:335
 msgid "Product Comparison"
 msgstr "Σύγκριση προϊόντων"
 
-#: includes/admin-page.php:216
+#: includes/admin-page.php:224
 msgid ""
 "Compare two to four catalog-visible products with live prices, "
 "availability, dimensions, and selected attributes."
@@ -124,80 +124,112 @@ msgstr ""
 "Συγκρίνετε δύο έως τέσσερα ορατά προϊόντα καταλόγου με ζωντανές τιμές, "
 "διαθεσιμότητα, διαστάσεις και επιλεγμένα χαρακτηριστικά."
 
-#: includes/admin-page.php:224
+#: includes/admin-page.php:229 includes/admin-page.php:236
+msgid "Manual or assigned"
+msgstr "Χειροκίνητο ή με αντιστοίχιση"
+
+#: includes/admin-page.php:230 includes/admin-page.php:341
+msgid "Smart Size Guide"
+msgstr "Έξυπνος οδηγός μεγεθών"
+
+#: includes/admin-page.php:231
+msgid ""
+"Reuse one native size chart across products and categories, inline or in an "
+"accessible dialog."
+msgstr ""
+"Επαναχρησιμοποιήστε έναν εγγενή πίνακα μεγεθών σε προϊόντα και κατηγορίες, "
+"μέσα στη σελίδα ή σε προσβάσιμο παράθυρο διαλόγου."
+
+#: includes/admin-page.php:236
+msgid "Automatic · Product details/tab"
+msgstr "Αυτόματο · Στοιχεία/καρτέλα προϊόντος"
+
+#: includes/admin-page.php:237 includes/admin-page.php:347
+msgid "Product Documents"
+msgstr "Έγγραφα προϊόντος"
+
+#: includes/admin-page.php:238
+msgid ""
+"Reuse manuals, technical sheets, warranty files, and downloads without "
+"duplicating them per product."
+msgstr ""
+"Επαναχρησιμοποιήστε εγχειρίδια, τεχνικά φυλλάδια, αρχεία εγγύησης και "
+"λήψεις χωρίς αντιγραφή σε κάθε προϊόν."
+
+#: includes/admin-page.php:246
 msgid "Useful WooCommerce clarity, placed where it matters."
 msgstr "Χρήσιμη σαφήνεια στο WooCommerce, εκεί όπου έχει σημασία."
 
-#: includes/admin-page.php:225
+#: includes/admin-page.php:247
 msgid ""
-"Make product facts, delivery timing, and free-shipping progress easier to "
-"understand—with automatic placements that remain under your control."
+"Make product facts, delivery, sizing, documents, and free-shipping progress "
+"easier to understand—with placements that remain under your control."
 msgstr ""
-"Κάντε τα στοιχεία προϊόντος, τον χρόνο παράδοσης και την πρόοδο δωρεάν "
-"αποστολής πιο κατανοητά, με αυτόματες τοποθετήσεις που παραμένουν υπό τον "
-"έλεγχό σας."
+"Κάντε τα στοιχεία προϊόντος, την παράδοση, τα μεγέθη, τα έγγραφα και την "
+"πρόοδο δωρεάν αποστολής πιο κατανοητά, με τοποθετήσεις που παραμένουν υπό "
+"τον έλεγχό σας."
 
-#: includes/admin-page.php:228
+#: includes/admin-page.php:250
 msgid "Placement settings"
 msgstr "Ρυθμίσεις τοποθέτησης"
 
-#: includes/admin-page.php:230
+#: includes/admin-page.php:252
 msgid "Explore features"
 msgstr "Εξερεύνηση δυνατοτήτων"
 
-#: includes/admin-page.php:233
+#: includes/admin-page.php:255
 msgid "Plugin status"
 msgstr "Κατάσταση plugin"
 
-#: includes/admin-page.php:234
+#: includes/admin-page.php:256
 msgid "Lineweb — Creative Digital Agency"
 msgstr "Lineweb — Δημιουργικό Ψηφιακό Γραφείο"
 
-#: includes/admin-page.php:236
+#: includes/admin-page.php:258
 msgid "Commerce Suite is active"
 msgstr "Το Commerce Suite είναι ενεργό"
 
-#: includes/admin-page.php:237
+#: includes/admin-page.php:259
 #. translators: %s: plugin version.
 #, php-format
 msgid "Version %s · WooCommerce-native"
 msgstr "Έκδοση %s · Εγγενές στο WooCommerce"
 
-#: includes/admin-page.php:242
+#: includes/admin-page.php:264
 msgid "Suite summary"
 msgstr "Σύνοψη σουίτας"
 
-#: includes/admin-page.php:243
-msgid "4 practical blocks"
-msgstr "4 πρακτικά blocks"
+#: includes/admin-page.php:265
+msgid "6 practical blocks"
+msgstr "6 πρακτικά blocks"
 
-#: includes/admin-page.php:243
-msgid "Product, delivery, comparison, and cart"
-msgstr "Προϊόν, παράδοση, σύγκριση και καλάθι"
+#: includes/admin-page.php:265
+msgid "Product, delivery, sizing, documents, comparison, and cart"
+msgstr "Προϊόν, παράδοση, μεγέθη, έγγραφα, σύγκριση και καλάθι"
 
-#: includes/admin-page.php:244
+#: includes/admin-page.php:266
 #. translators: %d: enabled placement count.
 #, php-format
-msgid "%d of 3 automatic"
-msgstr "%d από 3 αυτόματα"
+msgid "%d of 5 automatic"
+msgstr "%d από 5 αυτόματα"
 
-#: includes/admin-page.php:244
+#: includes/admin-page.php:266
 msgid "Live placement status"
 msgstr "Ζωντανή κατάσταση τοποθετήσεων"
 
-#: includes/admin-page.php:245
+#: includes/admin-page.php:267
 msgid "Woo-owned data"
 msgstr "Δεδομένα του WooCommerce"
 
-#: includes/admin-page.php:245
+#: includes/admin-page.php:267
 msgid "No copied catalog facts"
 msgstr "Χωρίς αντιγραφή στοιχείων καταλόγου"
 
-#: includes/admin-page.php:250
+#: includes/admin-page.php:272
 msgid "Features customers can actually use"
 msgstr "Δυνατότητες που οι πελάτες χρησιμοποιούν πραγματικά"
 
-#: includes/admin-page.php:251
+#: includes/admin-page.php:273
 msgid ""
 "Open a feature to see whether it appears automatically, where it belongs, "
 "and what the merchant controls."
@@ -205,11 +237,11 @@ msgstr ""
 "Ανοίξτε μια δυνατότητα για να δείτε αν εμφανίζεται αυτόματα, πού ανήκει και "
 "τι ελέγχει ο έμπορος."
 
-#: includes/admin-page.php:262
+#: includes/admin-page.php:284
 msgid "Automatic placement status"
 msgstr "Κατάσταση αυτόματων τοποθετήσεων"
 
-#: includes/admin-page.php:263
+#: includes/admin-page.php:285
 msgid ""
 "These integrations use official WooCommerce positions. Change them at any "
 "time without editing a page or template."
@@ -217,43 +249,65 @@ msgstr ""
 "Αυτές οι ενσωματώσεις χρησιμοποιούν επίσημα σημεία του WooCommerce. Αλλάξτε "
 "τις οποιαδήποτε στιγμή χωρίς επεξεργασία σελίδας ή template."
 
-#: includes/admin-page.php:266 includes/auto-placements.php:171
+#: includes/admin-page.php:288 includes/auto-placements.php:198
 msgid "Product delivery estimate"
 msgstr "Εκτίμηση παράδοσης προϊόντος"
 
-#: includes/admin-page.php:266
+#: includes/admin-page.php:288
 msgid "Selected, but paused until the global profile is confirmed."
 msgstr "Επιλεγμένη, αλλά σε παύση μέχρι να επιβεβαιωθεί το καθολικό προφίλ."
 
-#: includes/admin-page.php:266
+#: includes/admin-page.php:288
 msgid "After the add-to-cart area on physical product pages."
 msgstr "Μετά την περιοχή προσθήκης στο καλάθι στις σελίδες φυσικών προϊόντων."
 
-#: includes/admin-page.php:267 includes/auto-placements.php:178
+#: includes/admin-page.php:289 includes/auto-placements.php:205
+msgid "Product size guide"
+msgstr "Οδηγός μεγεθών προϊόντος"
+
+#: includes/admin-page.php:289
+msgid "A dialog button after add to cart when an assigned guide exists."
+msgstr ""
+"Κουμπί διαλόγου μετά την προσθήκη στο καλάθι, όταν υπάρχει αντιστοιχισμένος "
+"οδηγός."
+
+#: includes/admin-page.php:290
+msgid "Product documents"
+msgstr "Έγγραφα προϊόντος"
+
+#: includes/admin-page.php:290
+msgid ""
+"After Product Details in block templates, or as a Downloads & documents tab "
+"in classic templates."
+msgstr ""
+"Μετά τα Στοιχεία προϊόντος σε block templates ή ως καρτέλα Λήψεις & έγγραφα "
+"σε κλασικά templates."
+
+#: includes/admin-page.php:291 includes/auto-placements.php:219
 msgid "Cart free-shipping progress"
 msgstr "Πρόοδος δωρεάν αποστολής στο Καλάθι"
 
-#: includes/admin-page.php:267
+#: includes/admin-page.php:291
 msgid "Inside Cart totals, immediately before the checkout action."
 msgstr "Μέσα στα σύνολα του Καλαθιού, ακριβώς πριν από την ενέργεια checkout."
 
-#: includes/admin-page.php:268 includes/auto-placements.php:185
+#: includes/admin-page.php:292 includes/auto-placements.php:226
 msgid "Mini-Cart free-shipping progress"
 msgstr "Πρόοδος δωρεάν αποστολής στο Mini-Cart"
 
-#: includes/admin-page.php:268
+#: includes/admin-page.php:292
 msgid "Between Mini-Cart items and its action buttons."
 msgstr "Ανάμεσα στα στοιχεία του Mini-Cart και τα κουμπιά ενεργειών του."
 
-#: includes/admin-page.php:271
+#: includes/admin-page.php:295
 msgid "Manage placements"
 msgstr "Διαχείριση τοποθετήσεων"
 
-#: includes/admin-page.php:277
+#: includes/admin-page.php:301
 msgid "Merchant diagnostics"
 msgstr "Διαγνωστικά εμπόρου"
 
-#: includes/admin-page.php:278
+#: includes/admin-page.php:302
 msgid ""
 "Read-only checks explain what is configured, paused, duplicated, or "
 "unsupported without changing store data."
@@ -262,11 +316,11 @@ msgstr ""
 "διπλοεμφανιστεί ή δεν υποστηρίζεται, χωρίς αλλαγή δεδομένων του "
 "καταστήματος."
 
-#: includes/admin-page.php:287
+#: includes/admin-page.php:311
 msgid "Where each feature belongs"
 msgstr "Πού ανήκει κάθε δυνατότητα"
 
-#: includes/admin-page.php:288
+#: includes/admin-page.php:312
 msgid ""
 "Automatic features work immediately. Manual blocks remain available for "
 "product templates, landing pages, buying guides, posts, and pages."
@@ -275,7 +329,7 @@ msgstr ""
 "παραμένουν διαθέσιμα για templates προϊόντων, landing pages, οδηγούς "
 "αγοράς, άρθρα και σελίδες."
 
-#: includes/admin-page.php:294
+#: includes/admin-page.php:318
 msgid ""
 "Use it when you want a custom, compact presentation instead of duplicating "
 "WooCommerce Additional Information automatically."
@@ -283,23 +337,23 @@ msgstr ""
 "Χρησιμοποιήστε το όταν θέλετε μια προσαρμοσμένη, συμπαγή παρουσίαση αντί να "
 "αντιγράφετε αυτόματα τις Πρόσθετες πληροφορίες του WooCommerce."
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Current or selected product"
 msgstr "Τρέχον ή επιλεγμένο προϊόν"
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Live catalog facts through WooCommerce"
 msgstr "Ζωντανά στοιχεία καταλόγου μέσω WooCommerce"
 
-#: includes/admin-page.php:295
+#: includes/admin-page.php:319
 msgid "Useful in templates, guides, pages, and posts"
 msgstr "Χρήσιμο σε templates, οδηγούς, σελίδες και άρθρα"
 
-#: includes/admin-page.php:298 includes/admin-page.php:304
+#: includes/admin-page.php:322 includes/admin-page.php:328
 msgid "Automatic and manual"
 msgstr "Αυτόματο και χειροκίνητο"
 
-#: includes/admin-page.php:300
+#: includes/admin-page.php:324
 msgid ""
 "The automatic card appears after add to cart for physical products. Insert "
 "it manually when a landing page needs the same clarity."
@@ -308,19 +362,19 @@ msgstr ""
 "προϊόντα. Εισαγάγετέ τη χειροκίνητα όταν ένα landing page χρειάζεται την "
 "ίδια σαφήνεια."
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Stock and backorder aware"
 msgstr "Λαμβάνει υπόψη απόθεμα και backorders"
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Business days, cutoff time, and holidays"
 msgstr "Εργάσιμες ημέρες, ώρα λήξης και αργίες"
 
-#: includes/admin-page.php:301
+#: includes/admin-page.php:325
 msgid "Uses the WordPress timezone"
 msgstr "Χρησιμοποιεί τη ζώνη ώρας του WordPress"
 
-#: includes/admin-page.php:306
+#: includes/admin-page.php:330
 msgid ""
 "The Cart and Mini-Cart placements follow the live customer cart. A manual "
 "block is also available for selected content."
@@ -328,19 +382,19 @@ msgstr ""
 "Οι τοποθετήσεις σε Καλάθι και Mini-Cart ακολουθούν το ζωντανό καλάθι του "
 "πελάτη. Διατίθεται επίσης χειροκίνητο block για επιλεγμένο περιεχόμενο."
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Automatic shipping-zone threshold"
 msgstr "Αυτόματο όριο ζώνης αποστολής"
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Live Store API updates"
 msgstr "Ζωντανές ενημερώσεις Store API"
 
-#: includes/admin-page.php:307
+#: includes/admin-page.php:331
 msgid "Respects WooCommerce subtotal and coupon policy"
 msgstr "Σέβεται το υποσύνολο και την πολιτική κουπονιών του WooCommerce"
 
-#: includes/admin-page.php:312
+#: includes/admin-page.php:336
 msgid ""
 "Use it in buying guides, posts, pages, or product content when shoppers "
 "need a factual side-by-side view."
@@ -348,23 +402,65 @@ msgstr ""
 "Χρησιμοποιήστε το σε οδηγούς αγοράς, άρθρα, σελίδες ή περιεχόμενο προϊόντος "
 "όταν οι αγοραστές χρειάζονται αντικειμενική παράλληλη σύγκριση."
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "Two to four live, catalog-visible products"
 msgstr "Δύο έως τέσσερα ζωντανά, ορατά προϊόντα καταλόγου"
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "WooCommerce prices, availability, dimensions, and visible attributes"
 msgstr "Τιμές, διαθεσιμότητα, διαστάσεις και ορατά χαρακτηριστικά WooCommerce"
 
-#: includes/admin-page.php:313
+#: includes/admin-page.php:337
 msgid "Responsive table and differences-only view"
 msgstr "Responsive πίνακας και προβολή μόνο διαφορών"
 
-#: includes/admin-page.php:320
+#: includes/admin-page.php:340 includes/admin-page.php:346
+msgid "Reusable and optional automatic placement"
+msgstr "Επαναχρησιμοποιήσιμο με προαιρετική αυτόματη τοποθέτηση"
+
+#: includes/admin-page.php:342
+msgid ""
+"Build the guide with native Table, Image, Heading, List, or Details blocks, "
+"then assign it once instead of copying size data into every product."
+msgstr ""
+"Δημιουργήστε τον οδηγό με τα εγγενή blocks Πίνακας, Εικόνα, Επικεφαλίδα, "
+"Λίστα ή Λεπτομέρειες και αντιστοιχίστε τον μία φορά αντί να αντιγράφετε "
+"μεγέθη σε κάθε προϊόν."
+
+#: includes/admin-page.php:343 includes/admin-page.php:349
+msgid "Product, category, and global fallback priority"
+msgstr "Προτεραιότητα προϊόντος, κατηγορίας και καθολικής εφεδρείας"
+
+#: includes/admin-page.php:343
+msgid "Inline layout or keyboard-accessible dialog"
+msgstr "Διάταξη μέσα στη σελίδα ή διάλογος προσβάσιμος από πληκτρολόγιο"
+
+#: includes/admin-page.php:343
+msgid "Automatic placement starts disabled"
+msgstr "Η αυτόματη τοποθέτηση ξεκινά απενεργοποιημένη"
+
+#: includes/admin-page.php:348
+msgid ""
+"Create a reusable set with native File and content blocks for manuals, "
+"specifications, warranties, certificates, and supporting links."
+msgstr ""
+"Δημιουργήστε επαναχρησιμοποιήσιμο σετ με εγγενή blocks Αρχείου και "
+"περιεχομένου για εγχειρίδια, προδιαγραφές, εγγυήσεις, πιστοποιητικά και "
+"συνδέσμους."
+
+#: includes/admin-page.php:349
+msgid "Official Product Details placement or classic product tab"
+msgstr "Επίσημη τοποθέτηση στα Στοιχεία προϊόντος ή κλασική καρτέλα προϊόντος"
+
+#: includes/admin-page.php:349
+msgid "Manual block for buying guides and landing pages"
+msgstr "Χειροκίνητο block για οδηγούς αγοράς και landing pages"
+
+#: includes/admin-page.php:356
 msgid "Your quickest workflow"
 msgstr "Η πιο γρήγορη διαδικασία"
 
-#: includes/admin-page.php:321
+#: includes/admin-page.php:357
 msgid ""
 "Automatic placements need no page editing. Use Gutenberg only when you want "
 "a block in an additional location."
@@ -372,61 +468,71 @@ msgstr ""
 "Οι αυτόματες τοποθετήσεις δεν χρειάζονται επεξεργασία σελίδας. "
 "Χρησιμοποιήστε το Gutenberg μόνο όταν θέλετε ένα block σε επιπλέον σημείο."
 
-#: includes/admin-page.php:324
+#: includes/admin-page.php:360
 msgid "Review placements"
 msgstr "Έλεγχος τοποθετήσεων"
 
-#: includes/admin-page.php:324
+#: includes/admin-page.php:360
 msgid "Confirm the product, Cart, and Mini-Cart integrations."
 msgstr "Επιβεβαιώστε τις ενσωματώσεις σε προϊόν, Καλάθι και Mini-Cart."
 
-#: includes/admin-page.php:325
-msgid "Check store data"
-msgstr "Έλεγχος δεδομένων καταστήματος"
+#: includes/admin-page.php:361
+msgid "Create reusable content"
+msgstr "Δημιουργήστε επαναχρησιμοποιήσιμο περιεχόμενο"
 
-#: includes/admin-page.php:325
-msgid "Make sure product dimensions and free-shipping rules are complete."
+#: includes/admin-page.php:361
+msgid ""
+"Add size guides or document sets, then assign them globally, by category, "
+"or per product."
 msgstr ""
-"Βεβαιωθείτε ότι οι διαστάσεις προϊόντων και οι κανόνες δωρεάν αποστολής "
-"είναι πλήρεις."
+"Προσθέστε οδηγούς μεγεθών ή σετ εγγράφων και αντιστοιχίστε τα καθολικά, ανά "
+"κατηγορία ή ανά προϊόν."
 
-#: includes/admin-page.php:326
+#: includes/admin-page.php:362
 msgid "Add manual blocks"
 msgstr "Προσθήκη χειροκίνητων blocks"
 
-#: includes/admin-page.php:326
+#: includes/admin-page.php:362
 msgid "Use the editor for landing pages, buying guides, or custom product content."
 msgstr ""
 "Χρησιμοποιήστε τον editor για landing pages, οδηγούς αγοράς ή προσαρμοσμένο "
 "περιεχόμενο προϊόντος."
 
-#: includes/admin-page.php:329
+#: includes/admin-page.php:365
 msgid "View products"
 msgstr "Προβολή προϊόντων"
 
-#: includes/admin-page.php:330
+#: includes/admin-page.php:366
+msgid "Manage size guides"
+msgstr "Διαχείριση οδηγών μεγεθών"
+
+#: includes/admin-page.php:367
+msgid "Manage document sets"
+msgstr "Διαχείριση σετ εγγράφων"
+
+#: includes/admin-page.php:368
 msgid "Create a landing page"
 msgstr "Δημιουργία landing page"
 
-#: includes/admin-page.php:331
+#: includes/admin-page.php:369
 msgid "Preview Cart"
 msgstr "Προεπισκόπηση Καλαθιού"
 
-#: includes/admin-page.php:339
+#: includes/admin-page.php:377
 msgid "Built by Lineweb"
 msgstr "Κατασκευάστηκε από τη Lineweb"
 
-#: includes/admin-page.php:339
+#: includes/admin-page.php:377
 msgid "Custom websites, software, and practical automation · Thessaloniki, Greece"
 msgstr ""
 "Custom ιστοσελίδες, λογισμικό και πρακτικοί αυτοματισμοί · Θεσσαλονίκη, "
 "Ελλάδα"
 
-#: includes/auto-placements.php:73 includes/diagnostics.php:41 src/delivery-estimate/edit.js:103
+#: includes/auto-placements.php:76 includes/diagnostics.php:41 src/delivery-estimate/edit.js:103
 msgid "Global delivery profile"
 msgstr "Καθολικό προφίλ παράδοσης"
 
-#: includes/auto-placements.php:74
+#: includes/auto-placements.php:77
 msgid ""
 "Used by automatic Delivery Estimate placements and by manual blocks set to "
 "Global profile. Review every value before confirming it."
@@ -435,109 +541,133 @@ msgstr ""
 "χειροκίνητα blocks που χρησιμοποιούν το Καθολικό προφίλ. Ελέγξτε κάθε τιμή "
 "πριν το επιβεβαιώσετε."
 
-#: includes/auto-placements.php:79
+#: includes/auto-placements.php:82
 msgid "Delivery range"
 msgstr "Εύρος παράδοσης"
 
-#: includes/auto-placements.php:80 src/delivery-estimate/edit.js:132
+#: includes/auto-placements.php:83 src/delivery-estimate/edit.js:132
 msgid "Minimum business days"
 msgstr "Ελάχιστες εργάσιμες ημέρες"
 
-#: includes/auto-placements.php:87 src/delivery-estimate/edit.js:150
+#: includes/auto-placements.php:90 src/delivery-estimate/edit.js:150
 msgid "Maximum business days"
 msgstr "Μέγιστες εργάσιμες ημέρες"
 
-#: includes/auto-placements.php:94 src/delivery-estimate/edit.js:162
+#: includes/auto-placements.php:97 src/delivery-estimate/edit.js:162
 msgid "Daily cutoff hour"
 msgstr "Καθημερινή ώρα λήξης"
 
-#: includes/auto-placements.php:95
+#: includes/auto-placements.php:98
 msgid "Store-local hour from 0 to 23."
 msgstr "Τοπική ώρα καταστήματος από 0 έως 23."
 
-#: includes/auto-placements.php:102
+#: includes/auto-placements.php:105
 msgid "Working days"
 msgstr "Εργάσιμες ημέρες"
 
-#: includes/auto-placements.php:108
+#: includes/auto-placements.php:111
 msgid "Monday"
 msgstr "Δευτέρα"
 
-#: includes/auto-placements.php:109
+#: includes/auto-placements.php:112
 msgid "Tuesday"
 msgstr "Τρίτη"
 
-#: includes/auto-placements.php:110
+#: includes/auto-placements.php:113
 msgid "Wednesday"
 msgstr "Τετάρτη"
 
-#: includes/auto-placements.php:111
+#: includes/auto-placements.php:114
 msgid "Thursday"
 msgstr "Πέμπτη"
 
-#: includes/auto-placements.php:112
+#: includes/auto-placements.php:115
 msgid "Friday"
 msgstr "Παρασκευή"
 
-#: includes/auto-placements.php:113
+#: includes/auto-placements.php:116
 msgid "Saturday"
 msgstr "Σάββατο"
 
-#: includes/auto-placements.php:114
+#: includes/auto-placements.php:117
 msgid "Sunday"
 msgstr "Κυριακή"
 
-#: includes/auto-placements.php:118
+#: includes/auto-placements.php:121
 msgid "Store holidays"
 msgstr "Αργίες καταστήματος"
 
-#: includes/auto-placements.php:119
+#: includes/auto-placements.php:122
 msgid "Comma-separated YYYY-MM-DD dates. Invalid values are ignored."
 msgstr "Ημερομηνίες YYYY-MM-DD χωρισμένες με κόμμα. Οι μη έγκυρες τιμές αγνοούνται."
 
-#: includes/auto-placements.php:126
+#: includes/auto-placements.php:129
 msgid "Backorders"
 msgstr "Παραγγελίες σε αναμονή αποθέματος"
 
-#: includes/auto-placements.php:131
+#: includes/auto-placements.php:134
 msgid "Show the backorder message"
 msgstr "Εμφάνιση μηνύματος backorder"
 
-#: includes/auto-placements.php:132
+#: includes/auto-placements.php:135
 msgid "Show a delayed delivery window"
 msgstr "Εμφάνιση καθυστερημένου εύρους παράδοσης"
 
-#: includes/auto-placements.php:133 includes/auto-placements.php:150
+#: includes/auto-placements.php:136 includes/auto-placements.php:153
 msgid "Hide the estimate"
 msgstr "Απόκρυψη εκτίμησης"
 
-#: includes/auto-placements.php:137
+#: includes/auto-placements.php:140
 msgid "Backorder extra days"
 msgstr "Επιπλέον ημέρες για backorder"
 
-#: includes/auto-placements.php:144
+#: includes/auto-placements.php:147
 msgid "Out-of-stock products"
 msgstr "Προϊόντα χωρίς απόθεμα"
 
-#: includes/auto-placements.php:149
+#: includes/auto-placements.php:152
 msgid "Show the out-of-stock message"
 msgstr "Εμφάνιση μηνύματος εξάντλησης"
 
-#: includes/auto-placements.php:154
+#: includes/auto-placements.php:157
 msgid "Confirm profile"
 msgstr "Επιβεβαίωση προφίλ"
 
-#: includes/auto-placements.php:155
+#: includes/auto-placements.php:158
 msgid "I have checked these delivery rules and approve their storefront use."
 msgstr ""
 "Έχω ελέγξει αυτούς τους κανόνες παράδοσης και εγκρίνω τη χρήση τους στο "
 "κατάστημα."
 
-#: includes/auto-placements.php:165
+#: includes/auto-placements.php:168
+msgid "Product content library"
+msgstr "Βιβλιοθήκη περιεχομένου προϊόντων"
+
+#: includes/auto-placements.php:169
+msgid ""
+"Choose optional store-wide fallbacks. Product overrides and category "
+"assignments take priority."
+msgstr ""
+"Επιλέξτε προαιρετικές εφεδρείες για όλο το κατάστημα. Οι επιλογές προϊόντος "
+"και οι αντιστοιχίσεις κατηγορίας έχουν προτεραιότητα."
+
+#: includes/auto-placements.php:174
+msgid "Default size guide"
+msgstr "Προεπιλεγμένος οδηγός μεγεθών"
+
+#: includes/auto-placements.php:178 includes/auto-placements.php:185
+msgid "No global default"
+msgstr "Χωρίς καθολική προεπιλογή"
+
+#: includes/auto-placements.php:181
+msgid "Default document set"
+msgstr "Προεπιλεγμένο σετ εγγράφων"
+
+#: includes/auto-placements.php:192
 msgid "Automatic placements"
 msgstr "Αυτόματες τοποθετήσεις"
 
-#: includes/auto-placements.php:166
+#: includes/auto-placements.php:193
 msgid ""
 "Useful blocks appear at WooCommerce conversion points automatically. "
 "Disable a placement here when a theme or custom template already provides "
@@ -547,13 +677,34 @@ msgstr ""
 "Απενεργοποιήστε εδώ μια τοποθέτηση όταν παρέχεται ήδη από το theme ή από "
 "custom template."
 
-#: includes/auto-placements.php:172
+#: includes/auto-placements.php:199
 msgid "Show Delivery Estimate after the add-to-cart area on physical product pages."
 msgstr ""
 "Εμφάνιση Εκτίμησης παράδοσης μετά την περιοχή προσθήκης στο καλάθι στις "
 "σελίδες φυσικών προϊόντων."
 
-#: includes/auto-placements.php:179
+#: includes/auto-placements.php:206
+msgid ""
+"Show a size-guide button immediately after the add-to-cart form when a "
+"guide matches the product."
+msgstr ""
+"Εμφάνιση κουμπιού οδηγού μεγεθών αμέσως μετά τη φόρμα προσθήκης στο καλάθι, "
+"όταν ένας οδηγός αντιστοιχεί στο προϊόν."
+
+#: includes/auto-placements.php:212
+msgid "Product documents tab"
+msgstr "Καρτέλα εγγράφων προϊόντος"
+
+#: includes/auto-placements.php:213
+msgid ""
+"Show Product Documents after Product Details in block templates, or add a "
+"Downloads & documents tab in classic templates, when a document set matches."
+msgstr ""
+"Εμφάνιση των Εγγράφων προϊόντος μετά τα Στοιχεία προϊόντος σε block "
+"templates ή προσθήκη καρτέλας Λήψεις & έγγραφα σε κλασικά templates, όταν "
+"αντιστοιχεί ένα σετ εγγράφων."
+
+#: includes/auto-placements.php:220
 msgid ""
 "Show Free Shipping Progress before checkout in the official Cart block or "
 "in the classic cart."
@@ -561,13 +712,17 @@ msgstr ""
 "Εμφάνιση Προόδου δωρεάν αποστολής πριν από το checkout στο επίσημο Cart "
 "block ή στο κλασικό καλάθι."
 
-#: includes/auto-placements.php:186
+#: includes/auto-placements.php:227
 msgid ""
 "Show Free Shipping Progress between the Mini-Cart items and its action "
 "buttons."
 msgstr ""
 "Εμφάνιση Προόδου δωρεάν αποστολής ανάμεσα στα στοιχεία του Mini-Cart και τα "
 "κουμπιά ενεργειών του."
+
+#: includes/auto-placements.php:678
+msgid "Downloads & documents"
+msgstr "Λήψεις & έγγραφα"
 
 #: includes/commerce-helpers.php:175 src/product-specifications/edit.js:31
 msgid "SKU"
@@ -617,6 +772,114 @@ msgstr "Αν η μέθοδος δωρεάν αποστολής αξιολογε�
 msgid "Whether displayed product subtotals include tax."
 msgstr "Αν τα εμφανιζόμενα υποσύνολα προϊόντων περιλαμβάνουν φόρο."
 
+#: includes/content-library.php:18
+msgid "Size Guide"
+msgstr "Οδηγός μεγεθών"
+
+#: includes/content-library.php:19
+msgid "Size Guides"
+msgstr "Οδηγοί μεγεθών"
+
+#: includes/content-library.php:24
+msgid "Document Set"
+msgstr "Σετ εγγράφων"
+
+#: includes/content-library.php:25
+msgid "Document Sets"
+msgstr "Σετ εγγράφων"
+
+#: includes/content-library.php:58
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Add %s"
+msgstr "Προσθήκη: %s"
+
+#: includes/content-library.php:60
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Edit %s"
+msgstr "Επεξεργασία: %s"
+
+#: includes/content-library.php:62
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "New %s"
+msgstr "Νέο: %s"
+
+#: includes/content-library.php:64
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "Preview %s"
+msgstr "Προεπισκόπηση: %s"
+
+#: includes/content-library.php:66
+#. translators: %s: plural content library item label.
+#, php-format
+msgid "Search %s"
+msgstr "Αναζήτηση: %s"
+
+#: includes/content-library.php:68
+#. translators: %s: lowercase plural content library item label.
+#, php-format
+msgid "No %s found."
+msgstr "Δεν βρέθηκαν: %s."
+
+#: includes/content-library.php:70
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "%s published."
+msgstr "Δημοσιεύτηκε: %s."
+
+#: includes/content-library.php:72
+#. translators: %s: singular content library item label.
+#, php-format
+msgid "%s updated."
+msgstr "Ενημερώθηκε: %s."
+
+#: includes/content-library.php:118
+msgid "Product assignment"
+msgstr "Αντιστοίχιση προϊόντων"
+
+#: includes/content-library.php:128
+msgid "Lineweb Commerce content"
+msgstr "Περιεχόμενο Lineweb Commerce"
+
+#: includes/content-library.php:143
+msgid "Use as a category default. A product-level selection always wins."
+msgstr ""
+"Χρησιμοποιήστε το ως προεπιλογή κατηγορίας. Η επιλογή σε επίπεδο προϊόντος "
+"υπερισχύει πάντα."
+
+#: includes/content-library.php:144
+msgid "Choose product categories"
+msgstr "Επιλέξτε κατηγορίες προϊόντων"
+
+#: includes/content-library.php:151
+msgid ""
+"Use Order in Page Attributes to choose which category default wins when "
+"several match."
+msgstr ""
+"Χρησιμοποιήστε τη Σειρά στα Χαρακτηριστικά σελίδας για να ορίσετε ποια "
+"προεπιλογή κατηγορίας υπερισχύει όταν ταιριάζουν πολλές."
+
+#: includes/content-library.php:207 src/size-guide/edit.js:79
+msgid "Size guide"
+msgstr "Οδηγός μεγεθών"
+
+#: includes/content-library.php:208 src/product-documents/edit.js:84
+msgid "Document set"
+msgstr "Σετ εγγράφων"
+
+#: includes/content-library.php:215
+msgid "Automatic: category or global default"
+msgstr "Αυτόματα: κατηγορία ή καθολική προεπιλογή"
+
+#: includes/content-library.php:222
+msgid "Product overrides take priority over category and global defaults."
+msgstr ""
+"Οι επιλογές προϊόντος έχουν προτεραιότητα από τις προεπιλογές κατηγορίας "
+"και καταστήματος."
+
 #: includes/decision-helpers.php:228 includes/decision-helpers.php:229
 msgid "Not enough reviewed criteria"
 msgstr "Δεν υπάρχουν αρκετά ελεγμένα κριτήρια"
@@ -649,11 +912,11 @@ msgstr ""
 "Δεν βρέθηκε ενεργή μέθοδος δωρεάν αποστολής· οι αυτόματες μπάρες προόδου "
 "παραμένουν κενές."
 
-#: includes/diagnostics.php:61
+#: includes/diagnostics.php:67
 msgid "Duplicate protection"
 msgstr "Προστασία από διπλοεμφάνιση"
 
-#: includes/diagnostics.php:63
+#: includes/diagnostics.php:69
 msgid ""
 "A manual block overlaps an enabled placement. Runtime duplicate protection "
 "will keep only one output."
@@ -661,19 +924,41 @@ msgstr ""
 "Ένα χειροκίνητο block επικαλύπτει ενεργή τοποθέτηση. Η προστασία runtime θα "
 "διατηρήσει μόνο μία εμφάνιση."
 
-#: includes/diagnostics.php:64
+#: includes/diagnostics.php:70
 msgid "No overlapping manual and automatic placement was detected."
 msgstr "Δεν εντοπίστηκε επικάλυψη χειροκίνητης και αυτόματης τοποθέτησης."
 
-#: includes/diagnostics.php:77
+#: includes/diagnostics.php:75
+msgid "Size-guide library"
+msgstr "Βιβλιοθήκη οδηγών μεγεθών"
+
+#: includes/diagnostics.php:76
+msgid "Product-document library"
+msgstr "Βιβλιοθήκη εγγράφων προϊόντων"
+
+#: includes/diagnostics.php:85
+msgid "Automatic placement is enabled, but no published reusable entry exists yet."
+msgstr ""
+"Η αυτόματη τοποθέτηση είναι ενεργή, αλλά δεν υπάρχει ακόμη δημοσιευμένη "
+"επαναχρησιμοποιήσιμη καταχώριση."
+
+#: includes/diagnostics.php:88
+#. translators: %d: number of published reusable entries.
+#, php-format
+msgid "%d published reusable entry is available."
+msgid_plural "%d published reusable entries are available."
+msgstr[0] "Υπάρχει %d δημοσιευμένη επαναχρησιμοποιήσιμη καταχώριση."
+msgstr[1] "Υπάρχουν %d δημοσιευμένες επαναχρησιμοποιήσιμες καταχωρίσεις."
+
+#: includes/diagnostics.php:104
 msgid "Product type coverage"
 msgstr "Κάλυψη τύπων προϊόντων"
 
-#: includes/diagnostics.php:79
+#: includes/diagnostics.php:106
 msgid "No published grouped or external products were detected."
 msgstr "Δεν εντοπίστηκαν δημοσιευμένα ομαδοποιημένα ή εξωτερικά προϊόντα."
 
-#: includes/diagnostics.php:80
+#: includes/diagnostics.php:107
 msgid ""
 "Grouped or external products exist. Delivery placement supports physical "
 "purchasable products; comparison still shows their catalog facts."
@@ -682,18 +967,21 @@ msgstr ""
 "υποστηρίζει φυσικά προϊόντα που μπορούν να αγοραστούν· η σύγκριση συνεχίζει "
 "να εμφανίζει τα στοιχεία καταλόγου τους."
 
-#: includes/diagnostics.php:85
+#: includes/diagnostics.php:112
 msgid "Actual placement locations"
 msgstr "Πραγματικά σημεία τοποθέτησης"
 
-#: includes/diagnostics.php:86
+#: includes/diagnostics.php:113
 msgid ""
-"Delivery: product add-to-cart area. Progress: Cart checkout action, Cart "
-"fallback, Mini-Cart block, and classic Mini-Cart widget."
+"Delivery and size guide: product add-to-cart area. Documents: after Product "
+"Details in block templates or a product tab in classic templates. Progress: "
+"Cart checkout action, Cart fallback, Mini-Cart block, and classic Mini-Cart "
+"widget."
 msgstr ""
-"Παράδοση: περιοχή προσθήκης προϊόντος στο καλάθι. Πρόοδος: ενέργεια "
-"checkout Καλαθιού, εφεδρικό Cart, Mini-Cart block και κλασικό widget "
-"Mini-Cart."
+"Παράδοση και οδηγός μεγεθών: περιοχή προσθήκης προϊόντος στο καλάθι. "
+"Έγγραφα: μετά τα Στοιχεία προϊόντος σε block templates ή σε καρτέλα "
+"προϊόντος σε κλασικά templates. Πρόοδος: ενέργεια checkout Καλαθιού, "
+"εφεδρεία Καλαθιού, block Mini-Cart και κλασικό widget Mini-Cart."
 
 #: src/decision-room/render.php:56
 msgid "No recommendation yet"
@@ -822,6 +1110,14 @@ msgstr "Χαρακτηριστικό"
 msgid "Not available"
 msgstr "Μη διαθέσιμο"
 
+#: src/size-guide/render.php:21
+msgid "View size guide"
+msgstr "Προβολή οδηγού μεγεθών"
+
+#: src/size-guide/render.php:27
+msgid "Close size guide"
+msgstr "Κλείσιμο οδηγού μεγεθών"
+
 #: src/decision-room/edit.js:112 src/shared/product-catalog.js:53
 msgid "WooCommerce products could not be loaded."
 msgstr "Δεν ήταν δυνατή η φόρτωση των προϊόντων WooCommerce."
@@ -864,7 +1160,7 @@ msgstr "Ετικέτα σεναρίου %d"
 msgid "Document structure"
 msgstr "Δομή εγγράφου"
 
-#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:223 src/product-comparison/edit.js:224 src/product-specifications/edit.js:146
+#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:223 src/product-comparison/edit.js:224 src/product-documents/edit.js:122 src/product-specifications/edit.js:146 src/size-guide/edit.js:139
 msgid "Heading level"
 msgstr "Επίπεδο επικεφαλίδας"
 
@@ -966,11 +1262,11 @@ msgstr "%1$s – %2$s"
 msgid "Product source"
 msgstr "Πηγή προϊόντος"
 
-#: src/delivery-estimate/edit.js:71 src/product-specifications/edit.js:90
+#: src/delivery-estimate/edit.js:71 src/product-documents/edit.js:63 src/product-specifications/edit.js:90 src/size-guide/edit.js:58
 msgid "WooCommerce product"
 msgstr "Προϊόν WooCommerce"
 
-#: src/delivery-estimate/edit.js:75 src/product-specifications/edit.js:94
+#: src/delivery-estimate/edit.js:75 src/product-documents/edit.js:67 src/product-specifications/edit.js:94 src/size-guide/edit.js:62
 msgid "Leave empty on a product page to use the current product."
 msgstr "Αφήστε κενό σε σελίδα προϊόντος για να χρησιμοποιηθεί το τρέχον προϊόν."
 
@@ -1108,6 +1404,50 @@ msgstr "Ετικέτα κουμπιού διαφορών"
 msgid "Select at least two products to build the live comparison."
 msgstr "Επιλέξτε τουλάχιστον δύο προϊόντα για να δημιουργηθεί η ζωντανή σύγκριση."
 
+#: src/product-documents/edit.js:59
+msgid "Document source"
+msgstr "Πηγή εγγράφων"
+
+#: src/product-documents/edit.js:85 src/size-guide/edit.js:80
+msgid "Automatic uses the product override, category match, then global default."
+msgstr ""
+"Η αυτόματη επιλογή χρησιμοποιεί πρώτα την επιλογή προϊόντος, μετά την "
+"αντιστοίχιση κατηγορίας και τέλος την καθολική προεπιλογή."
+
+#: src/product-documents/edit.js:92 src/size-guide/edit.js:87
+msgid "Automatic assignment"
+msgstr "Αυτόματη αντιστοίχιση"
+
+#: src/product-documents/edit.js:102 src/size-guide/edit.js:95
+msgid "Presentation"
+msgstr "Παρουσίαση"
+
+#: src/product-documents/edit.js:104
+msgid "Show heading"
+msgstr "Εμφάνιση επικεφαλίδας"
+
+#: src/product-documents/edit.js:112 src/size-guide/edit.js:119
+msgid "Custom heading"
+msgstr "Προσαρμοσμένη επικεφαλίδα"
+
+#: src/product-documents/edit.js:113
+msgid "Leave empty to use the reusable document-set title."
+msgstr ""
+"Αφήστε κενό για να χρησιμοποιηθεί ο τίτλος του επαναχρησιμοποιήσιμου σετ "
+"εγγράφων."
+
+#: src/product-documents/edit.js:138
+msgid ""
+"Choose a document set, choose a product, or place the block in a product "
+"template."
+msgstr ""
+"Επιλέξτε σετ εγγράφων, επιλέξτε προϊόν ή τοποθετήστε το block σε template "
+"προϊόντος."
+
+#: src/product-documents/edit.js:148
+msgid "No published document set matches this selection yet."
+msgstr "Κανένα δημοσιευμένο σετ εγγράφων δεν ταιριάζει ακόμη σε αυτή την επιλογή."
+
 #: src/product-specifications/edit.js:117
 msgid "Visible details"
 msgstr "Ορατές λεπτομέρειες"
@@ -1135,3 +1475,43 @@ msgstr "Επιλέξτε ένα προϊόν ή τοποθετήστε αυτό 
 #: src/product-specifications/edit.js:193
 msgid "This product has no visible specifications yet."
 msgstr "Αυτό το προϊόν δεν έχει ακόμη ορατές προδιαγραφές."
+
+#: src/shared/server-preview.js:37
+msgid "The preview could not be loaded."
+msgstr "Δεν ήταν δυνατή η φόρτωση της προεπισκόπησης."
+
+#: src/size-guide/edit.js:55
+msgid "Guide source"
+msgstr "Πηγή οδηγού"
+
+#: src/size-guide/edit.js:98
+msgid "Display"
+msgstr "Εμφάνιση"
+
+#: src/size-guide/edit.js:102
+msgid "Inline guide"
+msgstr "Οδηγός μέσα στη σελίδα"
+
+#: src/size-guide/edit.js:106
+msgid "Button and dialog"
+msgstr "Κουμπί και παράθυρο διαλόγου"
+
+#: src/size-guide/edit.js:120
+msgid "Leave empty to use the reusable guide title."
+msgstr "Αφήστε κενό για να χρησιμοποιηθεί ο τίτλος του επαναχρησιμοποιήσιμου οδηγού."
+
+#: src/size-guide/edit.js:130
+msgid "Button label"
+msgstr "Ετικέτα κουμπιού"
+
+#: src/size-guide/edit.js:155
+msgid "Choose a guide, choose a product, or place the block in a product template."
+msgstr ""
+"Επιλέξτε οδηγό, επιλέξτε προϊόν ή τοποθετήστε το block σε template "
+"προϊόντος."
+
+#: src/size-guide/edit.js:165
+msgid "No published size guide matches this selection yet."
+msgstr ""
+"Κανένας δημοσιευμένος οδηγός μεγεθών δεν ταιριάζει ακόμη σε αυτή την "
+"επιλογή."

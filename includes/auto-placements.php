@@ -19,8 +19,10 @@ defined( 'ABSPATH' ) || exit;
  */
 function lineweb_commerce_auto_placement_enabled( $placement ) {
 	$option_names = array(
-		'product_delivery' => 'lineweb_commerce_auto_product_delivery',
-		'cart_progress'    => 'lineweb_commerce_auto_cart_progress',
+		'product_delivery'   => 'lineweb_commerce_auto_product_delivery',
+		'product_size_guide' => 'lineweb_commerce_auto_product_size_guide',
+		'product_documents'  => 'lineweb_commerce_auto_product_documents',
+		'cart_progress'      => 'lineweb_commerce_auto_cart_progress',
 		'mini_cart_progress' => 'lineweb_commerce_auto_mini_cart_progress',
 	);
 
@@ -28,7 +30,8 @@ function lineweb_commerce_auto_placement_enabled( $placement ) {
 		return false;
 	}
 
-	$enabled = 'yes' === get_option( $option_names[ $placement ], 'yes' );
+	$default = in_array( $placement, array( 'product_size_guide', 'product_documents' ), true ) ? 'no' : 'yes';
+	$enabled = 'yes' === get_option( $option_names[ $placement ], $default );
 
 	if ( 'product_delivery' === $placement && ! lineweb_commerce_delivery_profile()['confirmed'] ) {
 		$enabled = false;
@@ -162,6 +165,30 @@ function lineweb_commerce_product_settings( $settings, $current_section ) {
 			'id'   => 'lineweb_commerce_delivery_profile',
 		),
 		array(
+			'title' => __( 'Product content library', 'lineweb-commerce' ),
+			'desc'  => __( 'Choose optional store-wide fallbacks. Product overrides and category assignments take priority.', 'lineweb-commerce' ),
+			'type'  => 'title',
+			'id'    => 'lineweb_commerce_content_library',
+		),
+		array(
+			'title'   => __( 'Default size guide', 'lineweb-commerce' ),
+			'id'      => 'lineweb_commerce_default_size_guide_id',
+			'default' => 0,
+			'type'    => 'select',
+			'options' => array( 0 => __( 'No global default', 'lineweb-commerce' ) ) + lineweb_commerce_content_library_options( 'lwc_size_guide' ),
+		),
+		array(
+			'title'   => __( 'Default document set', 'lineweb-commerce' ),
+			'id'      => 'lineweb_commerce_default_document_set_id',
+			'default' => 0,
+			'type'    => 'select',
+			'options' => array( 0 => __( 'No global default', 'lineweb-commerce' ) ) + lineweb_commerce_content_library_options( 'lwc_document_set' ),
+		),
+		array(
+			'type' => 'sectionend',
+			'id'   => 'lineweb_commerce_content_library',
+		),
+		array(
 			'title' => __( 'Automatic placements', 'lineweb-commerce' ),
 			'desc'  => __( 'Useful blocks appear at WooCommerce conversion points automatically. Disable a placement here when a theme or custom template already provides it.', 'lineweb-commerce' ),
 			'type'  => 'title',
@@ -172,6 +199,20 @@ function lineweb_commerce_product_settings( $settings, $current_section ) {
 			'desc'    => __( 'Show Delivery Estimate after the add-to-cart area on physical product pages.', 'lineweb-commerce' ),
 			'id'      => 'lineweb_commerce_auto_product_delivery',
 			'default' => 'yes',
+			'type'    => 'checkbox',
+		),
+		array(
+			'title'   => __( 'Product size guide', 'lineweb-commerce' ),
+			'desc'    => __( 'Show a size-guide button immediately after the add-to-cart form when a guide matches the product.', 'lineweb-commerce' ),
+			'id'      => 'lineweb_commerce_auto_product_size_guide',
+			'default' => 'no',
+			'type'    => 'checkbox',
+		),
+		array(
+			'title'   => __( 'Product documents tab', 'lineweb-commerce' ),
+			'desc'    => __( 'Show Product Documents after Product Details in block templates, or add a Downloads & documents tab in classic templates, when a document set matches.', 'lineweb-commerce' ),
+			'id'      => 'lineweb_commerce_auto_product_documents',
+			'default' => 'no',
 			'type'    => 'checkbox',
 		),
 		array(
@@ -296,14 +337,28 @@ function lineweb_commerce_hooked_block_types( $hooked_block_types, $relative_pos
 		return $hooked_block_types;
 	}
 
-	$hooked_block_type = '';
-
 	if (
 		'woocommerce/add-to-cart-form' === $anchor_block_type &&
 		lineweb_commerce_auto_placement_enabled( 'product_delivery' ) &&
 		! lineweb_commerce_template_context_has_block( $context, 'lineweb-commerce/delivery-estimate' )
 	) {
-		$hooked_block_type = 'lineweb-commerce/delivery-estimate';
+		$hooked_block_types[] = 'lineweb-commerce/delivery-estimate';
+	}
+
+	if (
+		'woocommerce/add-to-cart-form' === $anchor_block_type &&
+		lineweb_commerce_auto_placement_enabled( 'product_size_guide' ) &&
+		! lineweb_commerce_template_context_has_block( $context, 'lineweb-commerce/size-guide' )
+	) {
+		$hooked_block_types[] = 'lineweb-commerce/size-guide';
+	}
+
+	if (
+		'woocommerce/product-details' === $anchor_block_type &&
+		lineweb_commerce_auto_placement_enabled( 'product_documents' ) &&
+		! lineweb_commerce_template_context_has_block( $context, 'lineweb-commerce/product-documents' )
+	) {
+		$hooked_block_types[] = 'lineweb-commerce/product-documents';
 	}
 
 	if (
@@ -311,14 +366,10 @@ function lineweb_commerce_hooked_block_types( $hooked_block_types, $relative_pos
 		lineweb_commerce_auto_placement_enabled( 'mini_cart_progress' ) &&
 		! lineweb_commerce_template_context_has_block( $context, 'lineweb-commerce/free-shipping-progress' )
 	) {
-		$hooked_block_type = 'lineweb-commerce/free-shipping-progress';
+		$hooked_block_types[] = 'lineweb-commerce/free-shipping-progress';
 	}
 
-	if ( '' !== $hooked_block_type && ! in_array( $hooked_block_type, $hooked_block_types, true ) ) {
-		$hooked_block_types[] = $hooked_block_type;
-	}
-
-	return $hooked_block_types;
+	return array_values( array_unique( $hooked_block_types ) );
 }
 add_filter( 'hooked_block_types', 'lineweb_commerce_hooked_block_types', 10, 4 );
 
@@ -340,6 +391,19 @@ function lineweb_commerce_prepare_hooked_block( $parsed_hooked_block, $hooked_bl
 
 	if ( 'lineweb-commerce/delivery-estimate' === $hooked_block_type && 'woocommerce/add-to-cart-form' === $anchor_block_type ) {
 		return lineweb_commerce_mark_auto_block( $parsed_hooked_block, 'product-delivery', 'is-style-inline' );
+	}
+
+	if ( 'lineweb-commerce/size-guide' === $hooked_block_type && 'woocommerce/add-to-cart-form' === $anchor_block_type ) {
+		$parsed_hooked_block['attrs']['displayMode'] = 'dialog';
+
+		return lineweb_commerce_mark_auto_block( $parsed_hooked_block, 'product-size-guide', 'is-style-compact' );
+	}
+
+	if ( 'lineweb-commerce/product-documents' === $hooked_block_type && 'woocommerce/product-details' === $anchor_block_type ) {
+		$parsed_hooked_block['attrs']['showHeading'] = true;
+		$GLOBALS['lineweb_commerce_product_documents_hooked'] = true;
+
+		return lineweb_commerce_mark_auto_block( $parsed_hooked_block, 'product-documents', 'is-style-plain' );
 	}
 
 	if ( 'lineweb-commerce/free-shipping-progress' === $hooked_block_type && 'woocommerce/mini-cart-items-block' === $anchor_block_type ) {
@@ -459,6 +523,47 @@ function lineweb_commerce_single_product_template_has_block( $block_name ) {
 }
 
 /**
+ * Check whether a merchant-added template block exists, excluding our own
+ * persisted Block Hooks output.
+ *
+ * @param array[] $blocks     Parsed blocks.
+ * @param string  $block_name Block type name.
+ * @return bool
+ */
+function lineweb_commerce_parsed_blocks_have_manual_block( $blocks, $block_name ) {
+	foreach ( $blocks as $block ) {
+		if ( $block_name === ( $block['blockName'] ?? '' ) ) {
+			$classes = (string) ( $block['attrs']['className'] ?? '' );
+			if ( false === strpos( ' ' . $classes . ' ', ' lwc-auto-placement ' ) ) {
+				return true;
+			}
+		}
+
+		if ( ! empty( $block['innerBlocks'] ) && lineweb_commerce_parsed_blocks_have_manual_block( $block['innerBlocks'], $block_name ) ) {
+			return true;
+		}
+	}
+
+	return false;
+}
+
+/**
+ * Check the single-product template for a merchant-added block.
+ *
+ * @param string $block_name Block type name.
+ * @return bool
+ */
+function lineweb_commerce_single_product_template_has_manual_block( $block_name ) {
+	if ( ! function_exists( 'wp_is_block_theme' ) || ! wp_is_block_theme() || ! function_exists( 'get_block_template' ) ) {
+		return false;
+	}
+
+	$template = get_block_template( get_stylesheet() . '//single-product', 'wp_template' );
+
+	return $template instanceof WP_Block_Template && lineweb_commerce_parsed_blocks_have_manual_block( parse_blocks( $template->content ), $block_name );
+}
+
+/**
  * Show Delivery Estimate in the classic WooCommerce single-product summary.
  */
 function lineweb_commerce_classic_product_delivery() {
@@ -488,6 +593,96 @@ function lineweb_commerce_classic_product_delivery() {
 	);
 }
 add_action( 'woocommerce_single_product_summary', 'lineweb_commerce_classic_product_delivery', 35 );
+
+/**
+ * Show the assigned size guide after the classic add-to-cart form.
+ */
+function lineweb_commerce_classic_product_size_guide() {
+	if (
+		! lineweb_commerce_is_storefront_request() ||
+		! lineweb_commerce_auto_placement_enabled( 'product_size_guide' ) ||
+		! function_exists( 'is_product' ) ||
+		! is_product()
+	) {
+		return;
+	}
+
+	$product_id = get_queried_object_id();
+	$product    = wc_get_product( $product_id );
+
+	if (
+		! $product instanceof WC_Product ||
+		0 === lineweb_commerce_resolve_content_resource( 'lwc_size_guide', $product ) ||
+		lineweb_commerce_post_has_block( 'lineweb-commerce/size-guide', $product_id ) ||
+		lineweb_commerce_single_product_template_has_block( 'lineweb-commerce/size-guide' )
+	) {
+		return;
+	}
+
+	echo lineweb_commerce_render_auto_block( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		'lineweb-commerce/size-guide',
+		array(
+			'productId'   => $product_id,
+			'displayMode' => 'dialog',
+		),
+		'product-size-guide',
+		'is-style-compact'
+	);
+}
+add_action( 'woocommerce_single_product_summary', 'lineweb_commerce_classic_product_size_guide', 32 );
+
+/** Render the assigned product-document set inside the WooCommerce tab. */
+function lineweb_commerce_product_documents_tab_content() {
+	$product_id = get_queried_object_id();
+
+	echo lineweb_commerce_render_auto_block( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		'lineweb-commerce/product-documents',
+		array(
+			'productId'  => $product_id,
+			'showHeading' => false,
+		),
+		'product-documents',
+		'is-style-plain'
+	);
+}
+
+/**
+ * Add a product-documents tab only when a published set resolves.
+ *
+ * @param array<string, array<string, mixed>> $tabs Existing product tabs.
+ * @return array<string, array<string, mixed>>
+ */
+function lineweb_commerce_product_documents_tab( $tabs ) {
+	if (
+		! lineweb_commerce_is_storefront_request() ||
+		! lineweb_commerce_auto_placement_enabled( 'product_documents' ) ||
+		! function_exists( 'is_product' ) ||
+		! is_product()
+	) {
+		return $tabs;
+	}
+
+	$product_id = get_queried_object_id();
+	$product    = wc_get_product( $product_id );
+	if (
+		! $product instanceof WC_Product ||
+		0 === lineweb_commerce_resolve_content_resource( 'lwc_document_set', $product ) ||
+		lineweb_commerce_post_has_block( 'lineweb-commerce/product-documents', $product_id ) ||
+		! empty( $GLOBALS['lineweb_commerce_product_documents_hooked'] ) ||
+		lineweb_commerce_single_product_template_has_block( 'lineweb-commerce/product-documents' )
+	) {
+		return $tabs;
+	}
+
+	$tabs['lineweb_documents'] = array(
+		'title'    => __( 'Downloads & documents', 'lineweb-commerce' ),
+		'priority' => 35,
+		'callback' => 'lineweb_commerce_product_documents_tab_content',
+	);
+
+	return $tabs;
+}
+add_filter( 'woocommerce_product_tabs', 'lineweb_commerce_product_documents_tab', 20 );
 
 /**
  * Show Free Shipping Progress in the classic cart before cart totals.

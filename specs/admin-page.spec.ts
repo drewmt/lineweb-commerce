@@ -10,9 +10,20 @@ test( 'provides a useful responsive Commerce Suite administration home', async (
 			name: 'Useful WooCommerce clarity, placed where it matters.',
 		} )
 	).toBeVisible();
+	const featureCards = page.locator( '.lineweb-suite-admin__feature-card' );
+	await expect( featureCards ).toHaveCount( 6 );
 	await expect(
-		page.locator( '.lineweb-suite-admin__feature-card' )
-	).toHaveCount( 4 );
+		featureCards.getByRole( 'heading', {
+			name: 'Smart Size Guide',
+			level: 3,
+		} )
+	).toBeVisible();
+	await expect(
+		featureCards.getByRole( 'heading', {
+			name: 'Product Documents',
+			level: 3,
+		} )
+	).toBeVisible();
 	const brandLogo = page.getByRole( 'img', {
 		name: 'Lineweb — Creative Digital Agency',
 	} );
@@ -64,7 +75,7 @@ test( 'provides a useful responsive Commerce Suite administration home', async (
 			.locator(
 				'.lineweb-suite-admin__placement .lineweb-suite-admin__badge'
 			)
-	).toHaveText( [ 'Enabled', 'Enabled', 'Enabled' ] );
+	).toHaveText( [ 'Enabled', 'Enabled', 'Enabled', 'Enabled', 'Enabled' ] );
 
 	await page.screenshot( {
 		path: 'artifacts-commerce/commerce-admin-home.png',

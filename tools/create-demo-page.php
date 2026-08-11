@@ -55,6 +55,27 @@ $content = serialize_blocks(
 			'innerContent' => array(),
 		),
 		array(
+			'blockName'    => 'lineweb-commerce/size-guide',
+			'attrs'        => array(
+				'align'       => 'wide',
+				'productId'   => $product_ids[0],
+				'displayMode' => 'inline',
+			),
+			'innerBlocks'  => array(),
+			'innerHTML'    => '',
+			'innerContent' => array(),
+		),
+		array(
+			'blockName'    => 'lineweb-commerce/product-documents',
+			'attrs'        => array(
+				'align'     => 'wide',
+				'productId' => $product_ids[0],
+			),
+			'innerBlocks'  => array(),
+			'innerHTML'    => '',
+			'innerContent' => array(),
+		),
+		array(
 			'blockName'    => 'core/heading',
 			'attrs'        => array( 'level' => 2 ),
 			'innerBlocks'  => array(),

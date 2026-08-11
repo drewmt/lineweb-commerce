@@ -1,0 +1,62 @@
+{
+  "translation-revision-date": "2026-08-11 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "Size guide": [
+        "Οδηγός μεγεθών"
+      ],
+      "Heading level": [
+        "Επίπεδο επικεφαλίδας"
+      ],
+      "WooCommerce product": [
+        "Προϊόν WooCommerce"
+      ],
+      "Leave empty on a product page to use the current product.": [
+        "Αφήστε κενό σε σελίδα προϊόντος για να χρησιμοποιηθεί το τρέχον προϊόν."
+      ],
+      "Automatic uses the product override, category match, then global default.": [
+        "Η αυτόματη επιλογή χρησιμοποιεί πρώτα την επιλογή προϊόντος, μετά την αντιστοίχιση κατηγορίας και τέλος την καθολική προεπιλογή."
+      ],
+      "Automatic assignment": [
+        "Αυτόματη αντιστοίχιση"
+      ],
+      "Presentation": [
+        "Παρουσίαση"
+      ],
+      "Custom heading": [
+        "Προσαρμοσμένη επικεφαλίδα"
+      ],
+      "Guide source": [
+        "Πηγή οδηγού"
+      ],
+      "Display": [
+        "Εμφάνιση"
+      ],
+      "Inline guide": [
+        "Οδηγός μέσα στη σελίδα"
+      ],
+      "Button and dialog": [
+        "Κουμπί και παράθυρο διαλόγου"
+      ],
+      "Leave empty to use the reusable guide title.": [
+        "Αφήστε κενό για να χρησιμοποιηθεί ο τίτλος του επαναχρησιμοποιήσιμου οδηγού."
+      ],
+      "Button label": [
+        "Ετικέτα κουμπιού"
+      ],
+      "Choose a guide, choose a product, or place the block in a product template.": [
+        "Επιλέξτε οδηγό, επιλέξτε προϊόν ή τοποθετήστε το block σε template προϊόντος."
+      ],
+      "No published size guide matches this selection yet.": [
+        "Κανένας δημοσιευμένος οδηγός μεγεθών δεν ταιριάζει ακόμη σε αυτή την επιλογή."
+      ]
+    }
+  }
+}

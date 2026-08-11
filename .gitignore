@@ -2,6 +2,7 @@ node_modules/
 artifacts/
 artifacts-commerce/
 coverage/
+.wp-env.json
 test-results/
 *.zip
 .DS_Store

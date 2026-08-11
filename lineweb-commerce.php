@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       Lineweb Commerce Suite
- * Description:       Practical product, delivery, and cart blocks for WooCommerce.
- * Version:           0.6.0
+ * Description:       Practical product, delivery, sizing, documents, comparison, and cart tools for WooCommerce.
+ * Version:           0.7.0
  * Requires at least: 6.9
  * Requires PHP:      8.3
  * Requires Plugins:  woocommerce
@@ -19,13 +19,14 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LINEWEB_COMMERCE_VERSION', '0.6.0' );
+define( 'LINEWEB_COMMERCE_VERSION', '0.7.0' );
 define( 'LINEWEB_COMMERCE_FILE', __FILE__ );
 define( 'LINEWEB_COMMERCE_DIR', __DIR__ );
 define( 'LINEWEB_COMMERCE_URL', plugin_dir_url( __FILE__ ) );
 
 require_once __DIR__ . '/includes/decision-helpers.php';
 require_once __DIR__ . '/includes/commerce-helpers.php';
+require_once __DIR__ . '/includes/content-library.php';
 require_once __DIR__ . '/includes/auto-placements.php';
 require_once __DIR__ . '/includes/diagnostics.php';
 require_once __DIR__ . '/includes/admin-page.php';

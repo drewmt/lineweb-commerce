@@ -397,6 +397,81 @@ return array(
 		'viewScript' => 'file:./view.js',
 		'render' => 'file:./render.php'
 	),
+	'product-documents' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb-commerce/product-documents',
+		'version' => '0.7.0',
+		'title' => 'Product Documents',
+		'category' => 'lineweb-commerce',
+		'icon' => 'media-document',
+		'description' => 'Show reusable manuals, technical files, warranties, and product resources.',
+		'keywords' => array(
+			'woocommerce',
+			'documents',
+			'manuals',
+			'pdf',
+			'warranty'
+		),
+		'textdomain' => 'lineweb-commerce',
+		'attributes' => array(
+			'productId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'documentSetId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4
+				),
+				'default' => 2
+			),
+			'showHeading' => array(
+				'type' => 'boolean',
+				'default' => true
+			)
+		),
+		'usesContext' => array(
+			'postId',
+			'postType'
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'spacing' => array(
+				'margin' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'cards',
+				'label' => 'Cards',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'plain',
+				'label' => 'Plain'
+			)
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php'
+	),
 	'product-specifications' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
@@ -444,6 +519,90 @@ return array(
 			'showDimensions' => array(
 				'type' => 'boolean',
 				'default' => true
+			)
+		),
+		'usesContext' => array(
+			'postId',
+			'postType'
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'spacing' => array(
+				'margin' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'clean',
+				'label' => 'Clean',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'compact',
+				'label' => 'Compact'
+			)
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'viewScript' => 'file:./view.js',
+		'render' => 'file:./render.php'
+	),
+	'size-guide' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb-commerce/size-guide',
+		'version' => '0.7.0',
+		'title' => 'Smart Size Guide',
+		'category' => 'lineweb-commerce',
+		'icon' => 'editor-table',
+		'description' => 'Show the assigned reusable size guide inline or in an accessible dialog.',
+		'keywords' => array(
+			'woocommerce',
+			'size',
+			'guide',
+			'chart',
+			'fit'
+		),
+		'textdomain' => 'lineweb-commerce',
+		'attributes' => array(
+			'productId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'guideId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'displayMode' => array(
+				'type' => 'string',
+				'enum' => array(
+					'inline',
+					'dialog'
+				),
+				'default' => 'inline'
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4
+				),
+				'default' => 2
+			),
+			'buttonLabel' => array(
+				'type' => 'string',
+				'default' => 'View size guide'
 			)
 		),
 		'usesContext' => array(

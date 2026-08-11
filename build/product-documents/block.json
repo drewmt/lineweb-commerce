@@ -1,0 +1,75 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb-commerce/product-documents",
+  "version": "0.7.0",
+  "title": "Product Documents",
+  "category": "lineweb-commerce",
+  "icon": "media-document",
+  "description": "Show reusable manuals, technical files, warranties, and product resources.",
+  "keywords": [
+    "woocommerce",
+    "documents",
+    "manuals",
+    "pdf",
+    "warranty"
+  ],
+  "textdomain": "lineweb-commerce",
+  "attributes": {
+    "productId": {
+      "type": "number",
+      "default": 0
+    },
+    "documentSetId": {
+      "type": "number",
+      "default": 0
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "headingLevel": {
+      "type": "number",
+      "enum": [
+        2,
+        3,
+        4
+      ],
+      "default": 2
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "html": false,
+    "spacing": {
+      "margin": true
+    }
+  },
+  "styles": [
+    {
+      "name": "cards",
+      "label": "Cards",
+      "isDefault": true
+    },
+    {
+      "name": "plain",
+      "label": "Plain"
+    }
+  ],
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

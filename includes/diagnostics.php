@@ -52,10 +52,16 @@ function lineweb_commerce_diagnostics() {
 		),
 	);
 
-	$cart_page_id    = wc_get_page_id( 'cart' );
-	$cart_manual     = $cart_page_id > 0 && lineweb_commerce_post_has_block( 'lineweb-commerce/free-shipping-progress', $cart_page_id );
-	$delivery_manual = lineweb_commerce_single_product_template_has_block( 'lineweb-commerce/delivery-estimate' );
-	$duplicates      = ( $cart_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_cart_progress' ) ) || ( $delivery_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_product_delivery' ) );
+	$cart_page_id     = wc_get_page_id( 'cart' );
+	$cart_manual      = $cart_page_id > 0 && lineweb_commerce_post_has_block( 'lineweb-commerce/free-shipping-progress', $cart_page_id );
+	$delivery_manual  = lineweb_commerce_single_product_template_has_manual_block( 'lineweb-commerce/delivery-estimate' );
+	$size_manual      = lineweb_commerce_single_product_template_has_manual_block( 'lineweb-commerce/size-guide' );
+	$documents_manual = lineweb_commerce_single_product_template_has_manual_block( 'lineweb-commerce/product-documents' );
+	$duplicates       =
+		( $cart_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_cart_progress' ) ) ||
+		( $delivery_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_product_delivery' ) ) ||
+		( $size_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_product_size_guide' ) ) ||
+		( $documents_manual && lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_product_documents' ) );
 	$diagnostics[] = array(
 		'status'  => $duplicates ? 'info' : 'good',
 		'title'   => __( 'Duplicate protection', 'lineweb-commerce' ),
@@ -63,6 +69,27 @@ function lineweb_commerce_diagnostics() {
 			? __( 'A manual block overlaps an enabled placement. Runtime duplicate protection will keep only one output.', 'lineweb-commerce' )
 			: __( 'No overlapping manual and automatic placement was detected.', 'lineweb-commerce' ),
 	);
+
+	foreach (
+		array(
+			'lwc_size_guide'   => array( __( 'Size-guide library', 'lineweb-commerce' ), 'lineweb_commerce_auto_product_size_guide' ),
+			'lwc_document_set' => array( __( 'Product-document library', 'lineweb-commerce' ), 'lineweb_commerce_auto_product_documents' ),
+		) as $post_type => $library
+	) {
+		$count   = (int) wp_count_posts( $post_type )->publish;
+		$enabled = lineweb_commerce_admin_placement_enabled( $library[1] );
+		$diagnostics[] = array(
+			'status'  => $enabled && 0 === $count ? 'warning' : ( $count > 0 ? 'good' : 'info' ),
+			'title'   => $library[0],
+			'message' => $enabled && 0 === $count
+				? __( 'Automatic placement is enabled, but no published reusable entry exists yet.', 'lineweb-commerce' )
+				: sprintf(
+					/* translators: %d: number of published reusable entries. */
+					_n( '%d published reusable entry is available.', '%d published reusable entries are available.', $count, 'lineweb-commerce' ),
+					$count
+				),
+		);
+	}
 
 	$unsupported = wc_get_products(
 		array(
@@ -83,7 +110,7 @@ function lineweb_commerce_diagnostics() {
 	$diagnostics[] = array(
 		'status'  => 'info',
 		'title'   => __( 'Actual placement locations', 'lineweb-commerce' ),
-		'message' => __( 'Delivery: product add-to-cart area. Progress: Cart checkout action, Cart fallback, Mini-Cart block, and classic Mini-Cart widget.', 'lineweb-commerce' ),
+		'message' => __( 'Delivery and size guide: product add-to-cart area. Documents: after Product Details in block templates or a product tab in classic templates. Progress: Cart checkout action, Cart fallback, Mini-Cart block, and classic Mini-Cart widget.', 'lineweb-commerce' ),
 	);
 
 	return $diagnostics;

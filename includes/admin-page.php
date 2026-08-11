@@ -115,7 +115,13 @@ add_filter( 'plugin_action_links_' . plugin_basename( LINEWEB_COMMERCE_FILE ), '
  * @return bool
  */
 function lineweb_commerce_admin_placement_enabled( $option_name ) {
-	return 'yes' === get_option( $option_name, 'yes' );
+	$default = in_array(
+		$option_name,
+		array( 'lineweb_commerce_auto_product_size_guide', 'lineweb_commerce_auto_product_documents' ),
+		true
+	) ? 'no' : 'yes';
+
+	return 'yes' === get_option( $option_name, $default );
 }
 
 /**
@@ -181,12 +187,14 @@ function lineweb_commerce_render_admin_page() {
 	}
 
 	$product_delivery_selected = lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_product_delivery' );
-	$product_delivery_enabled = lineweb_commerce_auto_placement_enabled( 'product_delivery' );
-	$cart_progress_enabled    = lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_cart_progress' );
-	$mini_cart_enabled        = lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_mini_cart_progress' );
-	$enabled_count            = count( array_filter( array( $product_delivery_enabled, $cart_progress_enabled, $mini_cart_enabled ) ) );
-	$diagnostics              = lineweb_commerce_diagnostics();
-	$features                 = array(
+	$product_delivery_enabled  = lineweb_commerce_auto_placement_enabled( 'product_delivery' );
+	$size_guide_enabled        = lineweb_commerce_auto_placement_enabled( 'product_size_guide' );
+	$product_documents_enabled = lineweb_commerce_auto_placement_enabled( 'product_documents' );
+	$cart_progress_enabled     = lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_cart_progress' );
+	$mini_cart_enabled         = lineweb_commerce_admin_placement_enabled( 'lineweb_commerce_auto_mini_cart_progress' );
+	$enabled_count             = count( array_filter( array( $product_delivery_enabled, $size_guide_enabled, $product_documents_enabled, $cart_progress_enabled, $mini_cart_enabled ) ) );
+	$diagnostics               = lineweb_commerce_diagnostics();
+	$features                  = array(
 		array(
 			'id'          => 'product-specifications',
 			'icon'        => 'dashicons-list-view',
@@ -215,6 +223,20 @@ function lineweb_commerce_render_admin_page() {
 			'title'       => __( 'Product Comparison', 'lineweb-commerce' ),
 			'description' => __( 'Compare two to four catalog-visible products with live prices, availability, dimensions, and selected attributes.', 'lineweb-commerce' ),
 		),
+		array(
+			'id'          => 'size-guide',
+			'icon'        => 'dashicons-editor-table',
+			'meta'        => $size_guide_enabled ? __( 'Automatic · Enabled', 'lineweb-commerce' ) : __( 'Manual or assigned', 'lineweb-commerce' ),
+			'title'       => __( 'Smart Size Guide', 'lineweb-commerce' ),
+			'description' => __( 'Reuse one native size chart across products and categories, inline or in an accessible dialog.', 'lineweb-commerce' ),
+		),
+		array(
+			'id'          => 'product-documents',
+			'icon'        => 'dashicons-media-document',
+			'meta'        => $product_documents_enabled ? __( 'Automatic · Product details/tab', 'lineweb-commerce' ) : __( 'Manual or assigned', 'lineweb-commerce' ),
+			'title'       => __( 'Product Documents', 'lineweb-commerce' ),
+			'description' => __( 'Reuse manuals, technical sheets, warranty files, and downloads without duplicating them per product.', 'lineweb-commerce' ),
+		),
 	);
 	?>
 	<div class="wrap lineweb-suite-admin">
@@ -222,7 +244,7 @@ function lineweb_commerce_render_admin_page() {
 			<div>
 				<p class="lineweb-suite-admin__eyebrow"><?php esc_html_e( 'Lineweb Commerce Suite', 'lineweb-commerce' ); ?></p>
 				<h1 id="lineweb-commerce-title"><?php esc_html_e( 'Useful WooCommerce clarity, placed where it matters.', 'lineweb-commerce' ); ?></h1>
-				<p class="lineweb-suite-admin__lede"><?php esc_html_e( 'Make product facts, delivery timing, and free-shipping progress easier to understand—with automatic placements that remain under your control.', 'lineweb-commerce' ); ?></p>
+				<p class="lineweb-suite-admin__lede"><?php esc_html_e( 'Make product facts, delivery, sizing, documents, and free-shipping progress easier to understand—with placements that remain under your control.', 'lineweb-commerce' ); ?></p>
 				<div class="lineweb-suite-admin__actions">
 					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--primary" href="<?php echo esc_url( lineweb_commerce_admin_settings_url() ); ?>">
 						<span class="dashicons dashicons-admin-generic" aria-hidden="true"></span><?php esc_html_e( 'Placement settings', 'lineweb-commerce' ); ?>
@@ -240,8 +262,8 @@ function lineweb_commerce_render_admin_page() {
 		</section>
 
 		<div class="lineweb-suite-admin__quick-stats" aria-label="<?php esc_attr_e( 'Suite summary', 'lineweb-commerce' ); ?>">
-			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( '4 practical blocks', 'lineweb-commerce' ); ?></strong><span><?php esc_html_e( 'Product, delivery, comparison, and cart', 'lineweb-commerce' ); ?></span></div>
-			<div class="lineweb-suite-admin__stat"><strong><?php echo esc_html( sprintf( /* translators: %d: enabled placement count. */ __( '%d of 3 automatic', 'lineweb-commerce' ), $enabled_count ) ); ?></strong><span><?php esc_html_e( 'Live placement status', 'lineweb-commerce' ); ?></span></div>
+			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( '6 practical blocks', 'lineweb-commerce' ); ?></strong><span><?php esc_html_e( 'Product, delivery, sizing, documents, comparison, and cart', 'lineweb-commerce' ); ?></span></div>
+			<div class="lineweb-suite-admin__stat"><strong><?php echo esc_html( sprintf( /* translators: %d: enabled placement count. */ __( '%d of 5 automatic', 'lineweb-commerce' ), $enabled_count ) ); ?></strong><span><?php esc_html_e( 'Live placement status', 'lineweb-commerce' ); ?></span></div>
 			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( 'Woo-owned data', 'lineweb-commerce' ); ?></strong><span><?php esc_html_e( 'No copied catalog facts', 'lineweb-commerce' ); ?></span></div>
 		</div>
 
@@ -262,9 +284,11 @@ function lineweb_commerce_render_admin_page() {
 				<h2 id="lineweb-commerce-placement-title"><?php esc_html_e( 'Automatic placement status', 'lineweb-commerce' ); ?></h2>
 				<p><?php esc_html_e( 'These integrations use official WooCommerce positions. Change them at any time without editing a page or template.', 'lineweb-commerce' ); ?></p>
 			</div>
-			<div class="lineweb-suite-admin__placement-list">
-				<?php lineweb_commerce_admin_placement_row( __( 'Product delivery estimate', 'lineweb-commerce' ), $product_delivery_selected && ! $product_delivery_enabled ? __( 'Selected, but paused until the global profile is confirmed.', 'lineweb-commerce' ) : __( 'After the add-to-cart area on physical product pages.', 'lineweb-commerce' ), $product_delivery_enabled ); ?>
-				<?php lineweb_commerce_admin_placement_row( __( 'Cart free-shipping progress', 'lineweb-commerce' ), __( 'Inside Cart totals, immediately before the checkout action.', 'lineweb-commerce' ), $cart_progress_enabled ); ?>
+				<div class="lineweb-suite-admin__placement-list">
+					<?php lineweb_commerce_admin_placement_row( __( 'Product delivery estimate', 'lineweb-commerce' ), $product_delivery_selected && ! $product_delivery_enabled ? __( 'Selected, but paused until the global profile is confirmed.', 'lineweb-commerce' ) : __( 'After the add-to-cart area on physical product pages.', 'lineweb-commerce' ), $product_delivery_enabled ); ?>
+					<?php lineweb_commerce_admin_placement_row( __( 'Product size guide', 'lineweb-commerce' ), __( 'A dialog button after add to cart when an assigned guide exists.', 'lineweb-commerce' ), $size_guide_enabled ); ?>
+					<?php lineweb_commerce_admin_placement_row( __( 'Product documents', 'lineweb-commerce' ), __( 'After Product Details in block templates, or as a Downloads & documents tab in classic templates.', 'lineweb-commerce' ), $product_documents_enabled ); ?>
+					<?php lineweb_commerce_admin_placement_row( __( 'Cart free-shipping progress', 'lineweb-commerce' ), __( 'Inside Cart totals, immediately before the checkout action.', 'lineweb-commerce' ), $cart_progress_enabled ); ?>
 				<?php lineweb_commerce_admin_placement_row( __( 'Mini-Cart free-shipping progress', 'lineweb-commerce' ), __( 'Between Mini-Cart items and its action buttons.', 'lineweb-commerce' ), $mini_cart_enabled ); ?>
 			</div>
 			<div class="lineweb-suite-admin__detail-actions">
@@ -306,13 +330,25 @@ function lineweb_commerce_render_admin_page() {
 					<p><?php esc_html_e( 'The Cart and Mini-Cart placements follow the live customer cart. A manual block is also available for selected content.', 'lineweb-commerce' ); ?></p>
 					<ul><li><?php esc_html_e( 'Automatic shipping-zone threshold', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Live Store API updates', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Respects WooCommerce subtotal and coupon policy', 'lineweb-commerce' ); ?></li></ul>
 				</article>
-				<article id="product-comparison" class="lineweb-suite-admin__detail">
+					<article id="product-comparison" class="lineweb-suite-admin__detail">
 					<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Manual block', 'lineweb-commerce' ); ?></p>
 					<h3><?php esc_html_e( 'Product Comparison', 'lineweb-commerce' ); ?></h3>
 					<p><?php esc_html_e( 'Use it in buying guides, posts, pages, or product content when shoppers need a factual side-by-side view.', 'lineweb-commerce' ); ?></p>
-					<ul><li><?php esc_html_e( 'Two to four live, catalog-visible products', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'WooCommerce prices, availability, dimensions, and visible attributes', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Responsive table and differences-only view', 'lineweb-commerce' ); ?></li></ul>
-				</article>
-			</div>
+						<ul><li><?php esc_html_e( 'Two to four live, catalog-visible products', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'WooCommerce prices, availability, dimensions, and visible attributes', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Responsive table and differences-only view', 'lineweb-commerce' ); ?></li></ul>
+					</article>
+					<article id="size-guide" class="lineweb-suite-admin__detail">
+						<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Reusable and optional automatic placement', 'lineweb-commerce' ); ?></p>
+						<h3><?php esc_html_e( 'Smart Size Guide', 'lineweb-commerce' ); ?></h3>
+						<p><?php esc_html_e( 'Build the guide with native Table, Image, Heading, List, or Details blocks, then assign it once instead of copying size data into every product.', 'lineweb-commerce' ); ?></p>
+						<ul><li><?php esc_html_e( 'Product, category, and global fallback priority', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Inline layout or keyboard-accessible dialog', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Automatic placement starts disabled', 'lineweb-commerce' ); ?></li></ul>
+					</article>
+					<article id="product-documents" class="lineweb-suite-admin__detail">
+						<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Reusable and optional automatic placement', 'lineweb-commerce' ); ?></p>
+						<h3><?php esc_html_e( 'Product Documents', 'lineweb-commerce' ); ?></h3>
+						<p><?php esc_html_e( 'Create a reusable set with native File and content blocks for manuals, specifications, warranties, certificates, and supporting links.', 'lineweb-commerce' ); ?></p>
+						<ul><li><?php esc_html_e( 'Product, category, and global fallback priority', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Official Product Details placement or classic product tab', 'lineweb-commerce' ); ?></li><li><?php esc_html_e( 'Manual block for buying guides and landing pages', 'lineweb-commerce' ); ?></li></ul>
+					</article>
+				</div>
 		</section>
 
 		<section class="lineweb-suite-admin__section" aria-labelledby="lineweb-commerce-workflow-title">
@@ -322,12 +358,14 @@ function lineweb_commerce_render_admin_page() {
 			</div>
 			<div class="lineweb-suite-admin__workflow">
 				<div class="lineweb-suite-admin__step"><span>01</span><strong><?php esc_html_e( 'Review placements', 'lineweb-commerce' ); ?></strong><p><?php esc_html_e( 'Confirm the product, Cart, and Mini-Cart integrations.', 'lineweb-commerce' ); ?></p></div>
-				<div class="lineweb-suite-admin__step"><span>02</span><strong><?php esc_html_e( 'Check store data', 'lineweb-commerce' ); ?></strong><p><?php esc_html_e( 'Make sure product dimensions and free-shipping rules are complete.', 'lineweb-commerce' ); ?></p></div>
+					<div class="lineweb-suite-admin__step"><span>02</span><strong><?php esc_html_e( 'Create reusable content', 'lineweb-commerce' ); ?></strong><p><?php esc_html_e( 'Add size guides or document sets, then assign them globally, by category, or per product.', 'lineweb-commerce' ); ?></p></div>
 				<div class="lineweb-suite-admin__step"><span>03</span><strong><?php esc_html_e( 'Add manual blocks', 'lineweb-commerce' ); ?></strong><p><?php esc_html_e( 'Use the editor for landing pages, buying guides, or custom product content.', 'lineweb-commerce' ); ?></p></div>
 			</div>
-			<div class="lineweb-suite-admin__detail-actions">
-				<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'edit.php?post_type=product' ) ); ?>"><?php esc_html_e( 'View products', 'lineweb-commerce' ); ?></a>
-				<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=page' ) ); ?>"><?php esc_html_e( 'Create a landing page', 'lineweb-commerce' ); ?></a>
+				<div class="lineweb-suite-admin__detail-actions">
+					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'edit.php?post_type=product' ) ); ?>"><?php esc_html_e( 'View products', 'lineweb-commerce' ); ?></a>
+					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'edit.php?post_type=lwc_size_guide' ) ); ?>"><?php esc_html_e( 'Manage size guides', 'lineweb-commerce' ); ?></a>
+					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'edit.php?post_type=lwc_document_set' ) ); ?>"><?php esc_html_e( 'Manage document sets', 'lineweb-commerce' ); ?></a>
+					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=page' ) ); ?>"><?php esc_html_e( 'Create a landing page', 'lineweb-commerce' ); ?></a>
 				<a class="lineweb-suite-admin__button lineweb-suite-admin__button--ink" href="<?php echo esc_url( wc_get_cart_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Preview Cart', 'lineweb-commerce' ); ?> <span aria-hidden="true">↗</span></a>
 			</div>
 		</section>

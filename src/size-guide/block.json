@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb-commerce/size-guide",
+	"version": "0.7.0",
+	"title": "Smart Size Guide",
+	"category": "lineweb-commerce",
+	"icon": "editor-table",
+	"description": "Show the assigned reusable size guide inline or in an accessible dialog.",
+	"keywords": [ "woocommerce", "size", "guide", "chart", "fit" ],
+	"textdomain": "lineweb-commerce",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"guideId": { "type": "number", "default": 0 },
+		"displayMode": {
+			"type": "string",
+			"enum": [ "inline", "dialog" ],
+			"default": "inline"
+		},
+		"heading": { "type": "string", "default": "" },
+		"headingLevel": { "type": "number", "enum": [ 2, 3, 4 ], "default": 2 },
+		"buttonLabel": { "type": "string", "default": "View size guide" }
+	},
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"spacing": { "margin": true }
+	},
+	"styles": [
+		{ "name": "clean", "label": "Clean", "isDefault": true },
+		{ "name": "compact", "label": "Compact" }
+	],
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

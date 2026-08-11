@@ -128,6 +128,65 @@ if ( ! $term ) {
 }
 
 $category_id = is_wp_error( $term ) ? 0 : (int) ( is_array( $term ) ? $term['term_id'] : $term );
+
+/**
+ * Create or update one reusable demo entry and assign it to the demo category.
+ *
+ * @param string $post_type  Reusable content post type.
+ * @param string $slug       Stable entry slug.
+ * @param string $title      Entry title.
+ * @param string $content    Native block content.
+ * @param int    $category_id Product category ID.
+ * @return int
+ */
+function lineweb_commerce_demo_content_resource( $post_type, $slug, $title, $content, $category_id ) {
+	$existing = get_page_by_path( $slug, OBJECT, $post_type );
+	$post     = array(
+		'post_type'    => $post_type,
+		'post_status'  => 'publish',
+		'post_title'   => $title,
+		'post_name'    => $slug,
+		'post_content' => $content,
+		'menu_order'   => 10,
+	);
+	if ( $existing instanceof WP_Post ) {
+		$post['ID'] = $existing->ID;
+	}
+
+	$post_id = wp_insert_post( $post, true );
+	if ( is_wp_error( $post_id ) ) {
+		WP_CLI::error( $post_id->get_error_message() );
+	}
+
+	delete_post_meta( $post_id, '_lineweb_product_cat' );
+	if ( $category_id > 0 ) {
+		add_post_meta( $post_id, '_lineweb_product_cat', $category_id, false );
+	}
+
+	return (int) $post_id;
+}
+
+$size_guide_id = lineweb_commerce_demo_content_resource(
+	'lwc_size_guide',
+	'lineweb-demo-size-guide',
+	'Lineweb Demo Size Guide',
+	'<!-- wp:paragraph --><p>Measure around the widest point and compare the result with the table. If you are between sizes, choose the larger size.</p><!-- /wp:paragraph --><!-- wp:table {"hasFixedLayout":true} --><figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Size</th><th>Chest</th><th>Length</th></tr></thead><tbody><tr><td>Small</td><td>88–94 cm</td><td>68 cm</td></tr><tr><td>Medium</td><td>95–102 cm</td><td>71 cm</td></tr><tr><td>Large</td><td>103–110 cm</td><td>74 cm</td></tr></tbody></table></figure><!-- /wp:table --><!-- wp:details --><details class="wp-block-details"><summary>How to measure</summary><!-- wp:paragraph {"placeholder":"Type / to add a hidden block"} --><p>Keep the tape level and comfortably close to the body without pulling it tight.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+	$category_id
+);
+
+$document_url   = plugins_url( 'readme.txt', dirname( __DIR__ ) . '/lineweb-commerce.php' );
+$document_set_id = lineweb_commerce_demo_content_resource(
+	'lwc_document_set',
+	'lineweb-demo-product-documents',
+	'Lineweb Demo Product Documents',
+	'<!-- wp:file {"href":"' . esc_url( $document_url ) . '","showDownloadButton":true} --><div class="wp-block-file"><a href="' . esc_url( $document_url ) . '">Product installation and care guide</a><a href="' . esc_url( $document_url ) . '" class="wp-block-file__button wp-element-button" download>Download</a></div><!-- /wp:file --><!-- wp:details --><details class="wp-block-details"><summary>Warranty information</summary><!-- wp:paragraph {"placeholder":"Type / to add a hidden block"} --><p>Keep your order confirmation and follow the care instructions supplied with the product.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+	$category_id
+);
+
+// New automatic placements are off in production. The isolated demo enables
+// them explicitly so browser tests can exercise the real WooCommerce surfaces.
+update_option( 'lineweb_commerce_auto_product_size_guide', 'yes' );
+update_option( 'lineweb_commerce_auto_product_documents', 'yes' );
 $catalog     = array(
 	array(
 		'sku'         => 'LWC-DEMO-START',
@@ -253,6 +312,9 @@ if ( $variable_product instanceof WC_Product_Variable ) {
 	$variable_product->set_length( '40' );
 	$variable_product->set_width( '30' );
 	$variable_product->set_height( '10' );
+	if ( $category_id > 0 ) {
+		$variable_product->set_category_ids( array( $category_id ) );
+	}
 	$variable_product_id = $variable_product->save();
 
 	$variable_product->set_description(
@@ -312,4 +374,4 @@ if ( $variable_product instanceof WC_Product_Variable ) {
 	WP_CLI::warning( 'Skipped an incompatible existing variable-product SKU.' );
 }
 
-WP_CLI::success( 'Practical block demo product IDs: ' . implode( ',', $product_ids ) );
+WP_CLI::success( 'Practical block demo product IDs: ' . implode( ',', $product_ids ) . '; size guide: ' . $size_guide_id . '; documents: ' . $document_set_id );
