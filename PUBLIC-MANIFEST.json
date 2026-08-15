@@ -51,7 +51,7 @@
     },
     {
       "path": "build/decision-room/index.asset.php",
-      "sha256": "55f2cfc403c7b6be1f983fdf2a981e1ccf500ff62e0c5a754cb6db778fb92f18"
+      "sha256": "8b90466d6c79c0c5eab35abb59445651f9da5e2b3277d03054834c5806d44838"
     },
     {
       "path": "build/decision-room/index.css",
@@ -59,7 +59,7 @@
     },
     {
       "path": "build/decision-room/index.js",
-      "sha256": "c24b5ab4ce620b380b101151e01d8113566744866c0c8238bde6cc9b958c7e4c"
+      "sha256": "519db3dff290ad66173f9fc728b35db8818d7aa36cce20dbac17e56e33f9a1d2"
     },
     {
       "path": "build/decision-room/render.php",
@@ -91,7 +91,7 @@
     },
     {
       "path": "build/delivery-estimate/index.asset.php",
-      "sha256": "18c682a095533809cf2e6aeb63c597cf216f59d9f98e34a162b10eeb9a480185"
+      "sha256": "faad85c438e3b8b108647a0e76b905bacbef53d3e941ed2de2204ff25bed05d2"
     },
     {
       "path": "build/delivery-estimate/index.css",
@@ -99,7 +99,7 @@
     },
     {
       "path": "build/delivery-estimate/index.js",
-      "sha256": "3cc11e60b048eb67db0dee0a7eb5caca12ff7f1e87dbb106194756fa8f44ddea"
+      "sha256": "830ee7bda49e3e12139d78f7a038a15df5236158764018aafdec59f11ebae116"
     },
     {
       "path": "build/delivery-estimate/render.php",
@@ -131,7 +131,7 @@
     },
     {
       "path": "build/free-shipping-progress/index.asset.php",
-      "sha256": "8110ca4bcc02dcf5b501107eba57f51f64e8da3a72b23eafdf57616c16377cd5"
+      "sha256": "62dbbc658029b177881424e0c937086f744077c9f8d3b8b348eafa5766b258eb"
     },
     {
       "path": "build/free-shipping-progress/index.css",
@@ -139,7 +139,7 @@
     },
     {
       "path": "build/free-shipping-progress/index.js",
-      "sha256": "d5ff4470b05bd9c963c25d5017348cd12eb58b26311739247be19748bf1023c1"
+      "sha256": "c23ff16331ca0d4e7e49b2899685206509e6e651efa0dfbab508c63da25acf1b"
     },
     {
       "path": "build/free-shipping-progress/render.php",
@@ -171,7 +171,7 @@
     },
     {
       "path": "build/product-comparison/index.asset.php",
-      "sha256": "c1ba4ebe3cb6d38070dff8ca5d540524286f9873dc3fe70d20558d357d2ee115"
+      "sha256": "cdcbbd682f1e923e8b7522b4b75d6ce04fabfe42f4ba3f739f37181fefca9d08"
     },
     {
       "path": "build/product-comparison/index.css",
@@ -179,7 +179,7 @@
     },
     {
       "path": "build/product-comparison/index.js",
-      "sha256": "29d81a2c4e5d2e6baef8a3e36922c9b9ab0c7aed25e5906ecefd9b7155ce3a8f"
+      "sha256": "beecdc0598540bccb63f6d62b020122b4dda5b5b61fb84e7485d4b163d5a03e2"
     },
     {
       "path": "build/product-comparison/render.php",
@@ -211,7 +211,7 @@
     },
     {
       "path": "build/product-documents/index.asset.php",
-      "sha256": "8e9895d580335a579b43500dfe874e16c9bbaf51aadcb7e06da1c4f56343b8ee"
+      "sha256": "e36fafe0a7c205c68477ab6cacdb165b18f87ae8c46c91decfd045a46ecd736b"
     },
     {
       "path": "build/product-documents/index.css",
@@ -219,7 +219,7 @@
     },
     {
       "path": "build/product-documents/index.js",
-      "sha256": "b37cf7f475aa4554021c25ce7d2d511685a4958f60f67563916fff9304e7ed9f"
+      "sha256": "1a379ffa959d5289acef03d9c1169b2d88543a41b9a97c0b17380c582bb1b270"
     },
     {
       "path": "build/product-documents/render.php",
@@ -243,7 +243,7 @@
     },
     {
       "path": "build/product-specifications/index.asset.php",
-      "sha256": "fd5275175f0b69e90cdfd47ba83e08027e559816a180e130ea981fc8c929ee8d"
+      "sha256": "784a5f228fd15d8ddadd9e5a7b4b106659752df5d4941e849404a97ea868a147"
     },
     {
       "path": "build/product-specifications/index.css",
@@ -251,7 +251,7 @@
     },
     {
       "path": "build/product-specifications/index.js",
-      "sha256": "905ea12b11da4616a1c8485b9b4aa11d336b7128350daa5ccab323f208021319"
+      "sha256": "77102d26fff242ae1ba90a2a5f3f7a0be4fc7513eb25af34cd08262afacb5761"
     },
     {
       "path": "build/product-specifications/render.php",
@@ -283,7 +283,7 @@
     },
     {
       "path": "build/size-guide/index.asset.php",
-      "sha256": "c97ad8105929e4fd3c1e06b692894e90537d1cd9ba851d9ca44921540592dde5"
+      "sha256": "7b6c21ac3038f455b2ca5f4f39ac3e6fe1697ce851c54de90e97aeb71eb3f440"
     },
     {
       "path": "build/size-guide/index.css",
@@ -291,7 +291,7 @@
     },
     {
       "path": "build/size-guide/index.js",
-      "sha256": "59cd4f8ee2114c9283575b3f6142fdf78894856951c2bf0a431f0e04b7ebfb9a"
+      "sha256": "a4d48a348eafac2dcfa2e179ae341151c9135e0965a2d22b42d0f3d2bf35a4c5"
     },
     {
       "path": "build/size-guide/render.php",
@@ -671,7 +671,7 @@
     },
     {
       "path": "tools/normalize-generated.mjs",
-      "sha256": "387bc733e82c916def3d4eb00fdef503aa938dde28756708357dfd25fe15f594"
+      "sha256": "a22dc8863f3214d49ed39bdee6a517641e0e69e19be12c489f267ecd4a00b0b9"
     },
     {
       "path": "tools/render-demo-assets.mjs",
@@ -692,6 +692,10 @@
     {
       "path": "tools/write-ci-wp-env.mjs",
       "sha256": "f4e9f164b20d39a2e9561cb2861318ef7646dde7c07512bf9b469366f4901d6b"
+    },
+    {
+      "path": "webpack.config.js",
+      "sha256": "27efb41c36c75e8051c822fffe05e4524fe5295def8f068d15b43b8693908df5"
     },
     {
       "path": "wordpress-org-assets/banner-1544x500.png",
