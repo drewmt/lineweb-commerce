@@ -1,6 +1,7 @@
 node_modules/
 artifacts/
 artifacts-commerce/
+artifacts-checkout-gr/
 coverage/
 .wp-env.json
 test-results/

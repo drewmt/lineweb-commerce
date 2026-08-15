@@ -528,7 +528,7 @@ msgstr ""
 "Custom ιστοσελίδες, λογισμικό και πρακτικοί αυτοματισμοί · Θεσσαλονίκη, "
 "Ελλάδα"
 
-#: includes/auto-placements.php:76 includes/diagnostics.php:41 src/delivery-estimate/edit.js:103
+#: includes/auto-placements.php:76 includes/diagnostics.php:41 src/delivery-estimate/edit.js:105
 msgid "Global delivery profile"
 msgstr "Καθολικό προφίλ παράδοσης"
 
@@ -545,15 +545,15 @@ msgstr ""
 msgid "Delivery range"
 msgstr "Εύρος παράδοσης"
 
-#: includes/auto-placements.php:83 src/delivery-estimate/edit.js:132
+#: includes/auto-placements.php:83 src/delivery-estimate/edit.js:135
 msgid "Minimum business days"
 msgstr "Ελάχιστες εργάσιμες ημέρες"
 
-#: includes/auto-placements.php:90 src/delivery-estimate/edit.js:150
+#: includes/auto-placements.php:90 src/delivery-estimate/edit.js:154
 msgid "Maximum business days"
 msgstr "Μέγιστες εργάσιμες ημέρες"
 
-#: includes/auto-placements.php:97 src/delivery-estimate/edit.js:162
+#: includes/auto-placements.php:97 src/delivery-estimate/edit.js:167
 msgid "Daily cutoff hour"
 msgstr "Καθημερινή ώρα λήξης"
 
@@ -1085,7 +1085,7 @@ msgstr ""
 "Εκτίμηση βάσει της τρέχουσας διαθεσιμότητας και των εργάσιμων ημερών του "
 "καταστήματος."
 
-#: src/free-shipping-progress/render.php:76 src/free-shipping-progress/edit.js:143
+#: src/free-shipping-progress/render.php:76 src/free-shipping-progress/edit.js:148
 msgid "Free shipping progress"
 msgstr "Πρόοδος δωρεάν αποστολής"
 
@@ -1101,7 +1101,7 @@ msgstr "Κάντε οριζόντια κύλιση για να συγκρίνε�
 msgid "Product comparison table"
 msgstr "Πίνακας σύγκρισης προϊόντων"
 
-#: src/product-comparison/render.php:114 src/product-comparison/edit.js:276
+#: src/product-comparison/render.php:114 src/product-comparison/edit.js:279
 msgid "Feature"
 msgstr "Χαρακτηριστικό"
 
@@ -1160,7 +1160,7 @@ msgstr "Ετικέτα σεναρίου %d"
 msgid "Document structure"
 msgstr "Δομή εγγράφου"
 
-#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:223 src/product-comparison/edit.js:224 src/product-documents/edit.js:122 src/product-specifications/edit.js:146 src/size-guide/edit.js:139
+#: src/decision-room/edit.js:385 src/delivery-estimate/edit.js:231 src/product-comparison/edit.js:226 src/product-documents/edit.js:122 src/product-specifications/edit.js:148 src/size-guide/edit.js:139
 msgid "Heading level"
 msgstr "Επίπεδο επικεφαλίδας"
 
@@ -1262,27 +1262,27 @@ msgstr "%1$s – %2$s"
 msgid "Product source"
 msgstr "Πηγή προϊόντος"
 
-#: src/delivery-estimate/edit.js:71 src/product-documents/edit.js:63 src/product-specifications/edit.js:90 src/size-guide/edit.js:58
+#: src/delivery-estimate/edit.js:72 src/product-documents/edit.js:63 src/product-specifications/edit.js:91 src/size-guide/edit.js:58
 msgid "WooCommerce product"
 msgstr "Προϊόν WooCommerce"
 
-#: src/delivery-estimate/edit.js:75 src/product-documents/edit.js:67 src/product-specifications/edit.js:94 src/size-guide/edit.js:62
+#: src/delivery-estimate/edit.js:76 src/product-documents/edit.js:67 src/product-specifications/edit.js:95 src/size-guide/edit.js:62
 msgid "Leave empty on a product page to use the current product."
 msgstr "Αφήστε κενό σε σελίδα προϊόντος για να χρησιμοποιηθεί το τρέχον προϊόν."
 
-#: src/delivery-estimate/edit.js:97
+#: src/delivery-estimate/edit.js:98
 msgid "Delivery rules"
 msgstr "Κανόνες παράδοσης"
 
-#: src/delivery-estimate/edit.js:99
+#: src/delivery-estimate/edit.js:101
 msgid "Rules source"
 msgstr "Πηγή κανόνων"
 
-#: src/delivery-estimate/edit.js:110
+#: src/delivery-estimate/edit.js:112
 msgid "Local block override"
 msgstr "Τοπική παράκαμψη block"
 
-#: src/delivery-estimate/edit.js:123
+#: src/delivery-estimate/edit.js:125
 msgid ""
 "The global profile is not confirmed. This block will stay hidden on the "
 "storefront until a merchant approves it in WooCommerce settings."
@@ -1290,35 +1290,35 @@ msgstr ""
 "Το καθολικό προφίλ δεν έχει επιβεβαιωθεί. Αυτό το block θα παραμείνει κρυφό "
 "στο κατάστημα μέχρι να το εγκρίνει ο έμπορος στις ρυθμίσεις WooCommerce."
 
-#: src/delivery-estimate/edit.js:166
+#: src/delivery-estimate/edit.js:171
 msgid "Uses the WordPress site timezone."
 msgstr "Χρησιμοποιεί τη ζώνη ώρας του ιστότοπου WordPress."
 
-#: src/delivery-estimate/edit.js:178
+#: src/delivery-estimate/edit.js:183
 msgid "Skip weekends"
 msgstr "Παράλειψη Σαββατοκύριακων"
 
-#: src/delivery-estimate/edit.js:188
+#: src/delivery-estimate/edit.js:193
 msgid "Holiday dates"
 msgstr "Ημερομηνίες αργιών"
 
-#: src/delivery-estimate/edit.js:192
+#: src/delivery-estimate/edit.js:197
 msgid "Comma-separated YYYY-MM-DD dates."
 msgstr "Ημερομηνίες YYYY-MM-DD χωρισμένες με κόμμα."
 
-#: src/delivery-estimate/edit.js:204 src/free-shipping-progress/edit.js:91
+#: src/delivery-estimate/edit.js:209 src/free-shipping-progress/edit.js:93
 msgid "Messages"
 msgstr "Μηνύματα"
 
-#: src/delivery-estimate/edit.js:206
+#: src/delivery-estimate/edit.js:212
 msgid "Out-of-stock message"
 msgstr "Μήνυμα εξάντλησης αποθέματος"
 
-#: src/delivery-estimate/edit.js:216
+#: src/delivery-estimate/edit.js:223
 msgid "Backorder message"
 msgstr "Μήνυμα backorder"
 
-#: src/delivery-estimate/edit.js:256
+#: src/delivery-estimate/edit.js:264
 msgid "Choose a product, or use this block in a product template."
 msgstr "Επιλέξτε ένα προϊόν ή χρησιμοποιήστε αυτό το block σε template προϊόντος."
 
@@ -1326,17 +1326,17 @@ msgstr "Επιλέξτε ένα προϊόν ή χρησιμοποιήστε α�
 msgid "Free shipping rule"
 msgstr "Κανόνας δωρεάν αποστολής"
 
-#: src/free-shipping-progress/edit.js:49
+#: src/free-shipping-progress/edit.js:50
 msgid "Threshold"
 msgstr "Όριο"
 
-#: src/free-shipping-progress/edit.js:50
+#: src/free-shipping-progress/edit.js:51
 msgid "Use 0 to detect the matching WooCommerce free-shipping method automatically."
 msgstr ""
 "Χρησιμοποιήστε 0 για αυτόματο εντοπισμό της αντίστοιχης μεθόδου δωρεάν "
 "αποστολής WooCommerce."
 
-#: src/free-shipping-progress/edit.js:66
+#: src/free-shipping-progress/edit.js:67
 msgid ""
 "The editor uses a 100-unit preview in the store currency. The storefront "
 "uses the matching WooCommerce shipping zone."
@@ -1345,27 +1345,27 @@ msgstr ""
 "καταστήματος. Το storefront χρησιμοποιεί την αντίστοιχη ζώνη αποστολής "
 "WooCommerce."
 
-#: src/free-shipping-progress/edit.js:73
+#: src/free-shipping-progress/edit.js:75
 msgid "Editor preview cart total"
 msgstr "Σύνολο καλαθιού προεπισκόπησης editor"
 
-#: src/free-shipping-progress/edit.js:93
+#: src/free-shipping-progress/edit.js:96
 msgid "Progress message"
 msgstr "Μήνυμα προόδου"
 
-#: src/free-shipping-progress/edit.js:94
+#: src/free-shipping-progress/edit.js:97
 msgid "Use {amount} for the live remaining amount."
 msgstr "Χρησιμοποιήστε {amount} για το ζωντανό υπολειπόμενο ποσό."
 
-#: src/free-shipping-progress/edit.js:104
+#: src/free-shipping-progress/edit.js:108
 msgid "Success message"
 msgstr "Μήνυμα επιτυχίας"
 
-#: src/free-shipping-progress/edit.js:111
+#: src/free-shipping-progress/edit.js:116
 msgid "Empty-cart message"
 msgstr "Μήνυμα κενού καλαθιού"
 
-#: src/free-shipping-progress/edit.js:118
+#: src/free-shipping-progress/edit.js:123
 msgid "Hide when cart is empty"
 msgstr "Απόκρυψη όταν το καλάθι είναι κενό"
 
@@ -1380,27 +1380,27 @@ msgstr ""
 "κατάλογο."
 
 # translators: %d: product position.
-#: src/product-comparison/edit.js:162
+#: src/product-comparison/edit.js:163
 msgid "Product %d"
 msgstr "Προϊόν %d"
 
-#: src/product-comparison/edit.js:185
+#: src/product-comparison/edit.js:186
 msgid "Comparison rows"
 msgstr "Γραμμές σύγκρισης"
 
-#: src/product-comparison/edit.js:188 src/product-specifications/edit.js:125
+#: src/product-comparison/edit.js:189 src/product-specifications/edit.js:126
 msgid "Show availability"
 msgstr "Εμφάνιση διαθεσιμότητας"
 
-#: src/product-comparison/edit.js:195 src/product-specifications/edit.js:139
+#: src/product-comparison/edit.js:196 src/product-specifications/edit.js:140
 msgid "Show dimensions"
 msgstr "Εμφάνιση διαστάσεων"
 
-#: src/product-comparison/edit.js:235
+#: src/product-comparison/edit.js:238
 msgid "Differences button label"
 msgstr "Ετικέτα κουμπιού διαφορών"
 
-#: src/product-comparison/edit.js:264
+#: src/product-comparison/edit.js:267
 msgid "Select at least two products to build the live comparison."
 msgstr "Επιλέξτε τουλάχιστον δύο προϊόντα για να δημιουργηθεί η ζωντανή σύγκριση."
 
@@ -1448,31 +1448,31 @@ msgstr ""
 msgid "No published document set matches this selection yet."
 msgstr "Κανένα δημοσιευμένο σετ εγγράφων δεν ταιριάζει ακόμη σε αυτή την επιλογή."
 
-#: src/product-specifications/edit.js:117
+#: src/product-specifications/edit.js:118
 msgid "Visible details"
 msgstr "Ορατές λεπτομέρειες"
 
-#: src/product-specifications/edit.js:120
+#: src/product-specifications/edit.js:121
 msgid "Show SKU"
 msgstr "Εμφάνιση SKU"
 
-#: src/product-specifications/edit.js:132
+#: src/product-specifications/edit.js:133
 msgid "Show weight"
 msgstr "Εμφάνιση βάρους"
 
-#: src/product-specifications/edit.js:166
+#: src/product-specifications/edit.js:168
 msgid "Product information"
 msgstr "Πληροφορίες προϊόντος"
 
-#: src/product-specifications/edit.js:176
+#: src/product-specifications/edit.js:178
 msgid "Technical specifications"
 msgstr "Τεχνικές προδιαγραφές"
 
-#: src/product-specifications/edit.js:185
+#: src/product-specifications/edit.js:187
 msgid "Choose a product, or place this block in a product template."
 msgstr "Επιλέξτε ένα προϊόν ή τοποθετήστε αυτό το block σε template προϊόντος."
 
-#: src/product-specifications/edit.js:193
+#: src/product-specifications/edit.js:195
 msgid "This product has no visible specifications yet."
 msgstr "Αυτό το προϊόν δεν έχει ακόμη ορατές προδιαγραφές."
 
