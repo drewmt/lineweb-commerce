@@ -29,8 +29,8 @@ export function updateDelivery( root, variation ) {
 	const isInStock = state.is_in_stock ?? variation.is_in_stock;
 	const isOnBackorder = Boolean(
 		state.is_on_backorder ??
-			variation.is_on_backorder ??
-			variation.stock_status === 'onbackorder'
+		variation.is_on_backorder ??
+		variation.stock_status === 'onbackorder'
 	);
 
 	if ( isInStock === false ) {

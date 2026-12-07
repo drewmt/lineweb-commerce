@@ -7,7 +7,7 @@ Requires PHP: 8.3
 Requires Plugins: woocommerce
 WC requires at least: 10.8
 WC tested up to: 10.9
-Stable tag: 0.7.0
+Stable tag: 0.7.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,6 +99,10 @@ Support covers reproducible plugin defects on the WordPress, WooCommerce, and PH
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/ and include the plugin name, affected version, reproduction steps, and impact. Do not post credentials, customer data, or a production database export.
 
 == Changelog ==
+
+= 0.7.1 =
+
+* Refresh development and packaging tooling and rebuild the public 0.7 assets. WooCommerce behavior and product data are unchanged.
 
 = 0.7.0 =
 

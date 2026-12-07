@@ -33,7 +33,7 @@ export default function Edit( { attributes, setAttributes } ) {
 		: messageWithAmount(
 				attributes.message,
 				formatPreviewAmount( progress.remaining )
-		  );
+			);
 	const blockProps = useBlockProps( {
 		className: 'lwc-shipping-progress',
 	} );

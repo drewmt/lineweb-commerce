@@ -42,7 +42,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 				holidayDates: Object.keys( globalProfile?.holidays || {} ).join(
 					', '
 				),
-		  }
+			}
 		: attributes;
 	const window = calculateDeliveryWindow( rules );
 	const HeadingTag = `h${ attributes.headingLevel }`;

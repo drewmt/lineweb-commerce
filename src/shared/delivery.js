@@ -77,7 +77,7 @@ export function calculateDeliveryWindow( {
 						.map( Number )
 						.filter( ( day ) => day >= 1 && day <= 7 )
 				),
-		  ]
+			]
 		: null;
 	const resolvedMinimum = minimumBusinessDays ?? minimumDays;
 	const resolvedMaximum = maximumBusinessDays ?? maximumDays;

@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { contentLibraryOptions } from './content-library';
 
 describe( 'content library options', () => {
