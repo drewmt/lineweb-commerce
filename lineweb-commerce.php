@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Lineweb Commerce Suite
  * Description:       Practical product, delivery, sizing, documents, comparison, and cart tools for WooCommerce.
- * Version:           0.7.0
+ * Version:           0.7.1
  * Requires at least: 6.9
  * Requires PHP:      8.3
  * Requires Plugins:  woocommerce
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LINEWEB_COMMERCE_VERSION', '0.7.0' );
+define( 'LINEWEB_COMMERCE_VERSION', '0.7.1' );
 define( 'LINEWEB_COMMERCE_FILE', __FILE__ );
 define( 'LINEWEB_COMMERCE_DIR', __DIR__ );
 define( 'LINEWEB_COMMERCE_URL', plugin_dir_url( __FILE__ ) );

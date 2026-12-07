@@ -2,6 +2,10 @@
 
 All notable changes to Lineweb Commerce Suite are documented here.
 
+## 0.7.1 — 2026-12-07
+
+- Refresh development and packaging tooling and rebuild the public 0.7 assets. WooCommerce behavior and product data are unchanged.
+
 ## 0.7.0 — 2026-08-11
 
 - Added Smart Size Guide with reusable native-block content, product/category/global assignment priority, inline or accessible-dialog presentation, and optional add-to-cart placement.

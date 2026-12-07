@@ -70,7 +70,7 @@ All screenshots come from an isolated local demo store with synthetic products a
 - WooCommerce 10.8 or newer
 - PHP 8.3 or newer
 
-For development and automated browser testing, the repository uses Node.js 22 and Docker.
+For development and automated browser testing, the repository uses Node.js 24 and Docker.
 
 ## Accessibility and performance
 

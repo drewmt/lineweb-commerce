@@ -62,7 +62,7 @@ function dimensionValue( product ) {
 	return values.some( Boolean )
 		? `${ values.filter( Boolean ).join( ' × ' ) } ${
 				dimensions.unit || ''
-		  }`
+			}`
 		: '';
 }
 
@@ -212,11 +212,11 @@ export default function Edit( { attributes, setAttributes } ) {
 										? [
 												...attributes.selectedAttributes,
 												option.value,
-										  ].slice( 0, 12 )
+											].slice( 0, 12 )
 										: attributes.selectedAttributes.filter(
 												( value ) =>
 													value !== option.value
-										  ),
+											),
 								} )
 							}
 						/>

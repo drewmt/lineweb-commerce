@@ -767,11 +767,11 @@ export default function Edit( { attributes, setAttributes } ) {
 														? __(
 																'Available',
 																'lineweb-commerce'
-														  )
+															)
 														: __(
 																'Currently unavailable',
 																'lineweb-commerce'
-														  ) }
+															) }
 												</p>
 												<dl>
 													<div>
